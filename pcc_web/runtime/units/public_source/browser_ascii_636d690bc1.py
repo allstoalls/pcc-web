@@ -1,0 +1,344 @@
+# Generated Python functions and control flow; no executable IR payload.
+import math
+import struct
+import sys
+
+from pcc_web.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_web.runtime import _values as _storage
+_linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653 = False
+def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f2d30b3280_0) -> str:
+    "Generated function: fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653"
+    global _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653, unit_6995801ca66b
+    if not _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653:
+        from pcc_js.runtime.units.public_source import text_units_c29b368f8d as unit_6995801ca66b
+        _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653 = True
+    with state._heap.frame(state, (local_t2p_l0_f2d30b3280_0,)) as _roots:
+        try:
+            with _roots.heap.statement_context:
+                value_2 = local_t2p_l0_f2d30b3280_0.get()
+                value_3 = _Cell(value_2)
+                _roots.operands[-1].append(value_3)
+                value_4 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Unit_3c738b4fff(state, value_3)
+                _roots.operands[-1].append(value_4)
+                local_t2p_l1_135d58562b_4 = _roots.bind(_Cell(value_4))
+            with _roots.heap.statement_context:
+                try:
+                    local_t2p_l2_2f5406a576_5 = 0.0
+                finally:
+                    _roots.heap.poll()
+                with _roots.heap.statement_context:
+                    while True:
+                        try:
+                            value_7 = local_t2p_l2_2f5406a576_5
+                            value_8 = local_t2p_l1_135d58562b_4.get()
+                            if value_8 is None:
+                                raise PortableFault(1, None)
+                            value_9 = value_8.get()
+                            value_10 = len(value_9.cells)
+                            value_11 = int(value_10) & ((1 << 64) - 1)
+                            value_12 = float(value_11)
+                            value_13 = value_7 < value_12
+                            value_14 = value_13
+                        finally:
+                            _roots.heap.poll()
+                        if not value_14:
+                            break
+                        try:
+                            with _roots.heap.statement_context:
+                                value_15 = local_t2p_l1_135d58562b_4.get()
+                                _roots.operands[-1].append(value_15)
+                                if value_15 is None:
+                                    raise PortableFault(1, None)
+                                value_16 = value_15.get()
+                                _roots.operands[-1].append(value_16)
+                                value_17 = local_t2p_l2_2f5406a576_5
+                                value_18 = _roots.keep(value_17)
+                                if math.isnan(value_18):
+                                    value_18 = 0
+                                elif math.isinf(value_18):
+                                    value_18 = ((1 << 64) - 1) if value_18 > 0 else 0
+                                else:
+                                    value_18 = int(value_18)
+                                value_19 = int(value_18) & ((1 << 64) - 1)
+                                if value_19 < 0 or value_19 >= len(value_16.cells):
+                                    raise PortableFault(1, None)
+                                value_20 = value_16.cells[value_19].get()
+                                value_21 = value_20 >= 65.0
+                                value_22 = value_21
+                                if value_21:
+                                    value_23 = local_t2p_l1_135d58562b_4.get()
+                                    _roots.operands[-1].append(value_23)
+                                    if value_23 is None:
+                                        raise PortableFault(1, None)
+                                    value_24 = value_23.get()
+                                    _roots.operands[-1].append(value_24)
+                                    value_25 = local_t2p_l2_2f5406a576_5
+                                    value_26 = _roots.keep(value_25)
+                                    if math.isnan(value_26):
+                                        value_26 = 0
+                                    elif math.isinf(value_26):
+                                        value_26 = ((1 << 64) - 1) if value_26 > 0 else 0
+                                    else:
+                                        value_26 = int(value_26)
+                                    value_27 = int(value_26) & ((1 << 64) - 1)
+                                    if value_27 < 0 or value_27 >= len(value_24.cells):
+                                        raise PortableFault(1, None)
+                                    value_28 = value_24.cells[value_27].get()
+                                    value_29 = value_28 <= 90.0
+                                    value_22 = value_29
+                                if value_22:
+                                    try:
+                                        value_30 = None
+                                        try:
+                                            value_32 = local_t2p_l1_135d58562b_4.get()
+                                            if value_32 is None:
+                                                raise PortableFault(1, None)
+                                            value_33 = value_32.get()
+                                            value_31 = value_33
+                                        except PortableFault as value_34:
+                                            value_30 = value_34
+                                            value_31 = None
+                                        value_35 = local_t2p_l2_2f5406a576_5
+                                        value_36 = value_35
+                                        if math.isnan(value_36):
+                                            value_36 = 0
+                                        elif math.isinf(value_36):
+                                            value_36 = ((1 << 64) - 1) if value_36 > 0 else 0
+                                        else:
+                                            value_36 = int(value_36)
+                                        value_37 = int(value_36) & ((1 << 64) - 1)
+                                        value_38 = local_t2p_l1_135d58562b_4.get()
+                                        if value_38 is None:
+                                            raise PortableFault(1, None)
+                                        value_39 = value_38.get()
+                                        value_40 = local_t2p_l2_2f5406a576_5
+                                        value_41 = value_40
+                                        if math.isnan(value_41):
+                                            value_41 = 0
+                                        elif math.isinf(value_41):
+                                            value_41 = ((1 << 64) - 1) if value_41 > 0 else 0
+                                        else:
+                                            value_41 = int(value_41)
+                                        value_42 = int(value_41) & ((1 << 64) - 1)
+                                        if value_42 < 0 or value_42 >= len(value_39.cells):
+                                            raise PortableFault(1, None)
+                                        value_43 = value_39.cells[value_42].get()
+                                        value_44 = value_43 + 32.0
+                                        if value_30 is not None:
+                                            raise value_30
+                                        if value_37 < 0 or value_37 >= len(value_31.cells):
+                                            raise PortableFault(1, None)
+                                        value_31.cells[value_37].value = value_44
+                                    finally:
+                                        _roots.heap.poll()
+                                else:
+                                    pass
+                        except _Continue:
+                            pass
+                        except _Break:
+                            break
+                        try:
+                            try:
+                                value_45 = local_t2p_l2_2f5406a576_5
+                                value_46 = value_45 + 1.0
+                                local_t2p_l2_2f5406a576_5 = value_46
+                            finally:
+                                _roots.heap.poll()
+                        except _Continue:
+                            continue
+                        except _Break:
+                            break
+            with _roots.heap.statement_context:
+                value_47 = local_t2p_l1_135d58562b_4.get()
+                _roots.operands[-1].append(value_47)
+                value_48 = _Cell(value_47)
+                _roots.operands[-1].append(value_48)
+                value_49 = _Cell(0.0)
+                _roots.operands[-1].append(value_49)
+                value_50 = local_t2p_l1_135d58562b_4.get()
+                _roots.operands[-1].append(value_50)
+                if value_50 is None:
+                    raise PortableFault(1, None)
+                value_51 = value_50.get()
+                _roots.operands[-1].append(value_51)
+                value_52 = _roots.keep(len(value_51.cells))
+                value_53 = int(value_52) & ((1 << 64) - 1)
+                value_54 = float(value_53)
+                value_55 = _Cell(value_54)
+                _roots.operands[-1].append(value_55)
+                value_56 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Stri_642b9d4860(state, value_48, value_49, value_55)
+                return value_56
+            with _roots.heap.statement_context:
+                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            return None
+        except _Return as returned:
+            return returned.value
+
+_linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457 = False
+def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4724bf89c3_0) -> str:
+    "Generated function: fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457"
+    global _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457, unit_6995801ca66b
+    if not _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457:
+        from pcc_js.runtime.units.public_source import text_units_c29b368f8d as unit_6995801ca66b
+        _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457 = True
+    with state._heap.frame(state, (local_t2p_l3_4724bf89c3_0,)) as _roots:
+        try:
+            with _roots.heap.statement_context:
+                value_2 = local_t2p_l3_4724bf89c3_0.get()
+                value_3 = _Cell(value_2)
+                _roots.operands[-1].append(value_3)
+                value_4 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Unit_3c738b4fff(state, value_3)
+                _roots.operands[-1].append(value_4)
+                local_t2p_l4_683efe3e44_4 = _roots.bind(_Cell(value_4))
+            with _roots.heap.statement_context:
+                try:
+                    local_t2p_l5_b0cb50bf84_5 = 0.0
+                finally:
+                    _roots.heap.poll()
+                with _roots.heap.statement_context:
+                    while True:
+                        try:
+                            value_7 = local_t2p_l5_b0cb50bf84_5
+                            value_8 = local_t2p_l4_683efe3e44_4.get()
+                            if value_8 is None:
+                                raise PortableFault(1, None)
+                            value_9 = value_8.get()
+                            value_10 = len(value_9.cells)
+                            value_11 = int(value_10) & ((1 << 64) - 1)
+                            value_12 = float(value_11)
+                            value_13 = value_7 < value_12
+                            value_14 = value_13
+                        finally:
+                            _roots.heap.poll()
+                        if not value_14:
+                            break
+                        try:
+                            with _roots.heap.statement_context:
+                                value_15 = local_t2p_l4_683efe3e44_4.get()
+                                _roots.operands[-1].append(value_15)
+                                if value_15 is None:
+                                    raise PortableFault(1, None)
+                                value_16 = value_15.get()
+                                _roots.operands[-1].append(value_16)
+                                value_17 = local_t2p_l5_b0cb50bf84_5
+                                value_18 = _roots.keep(value_17)
+                                if math.isnan(value_18):
+                                    value_18 = 0
+                                elif math.isinf(value_18):
+                                    value_18 = ((1 << 64) - 1) if value_18 > 0 else 0
+                                else:
+                                    value_18 = int(value_18)
+                                value_19 = int(value_18) & ((1 << 64) - 1)
+                                if value_19 < 0 or value_19 >= len(value_16.cells):
+                                    raise PortableFault(1, None)
+                                value_20 = value_16.cells[value_19].get()
+                                value_21 = value_20 >= 97.0
+                                value_22 = value_21
+                                if value_21:
+                                    value_23 = local_t2p_l4_683efe3e44_4.get()
+                                    _roots.operands[-1].append(value_23)
+                                    if value_23 is None:
+                                        raise PortableFault(1, None)
+                                    value_24 = value_23.get()
+                                    _roots.operands[-1].append(value_24)
+                                    value_25 = local_t2p_l5_b0cb50bf84_5
+                                    value_26 = _roots.keep(value_25)
+                                    if math.isnan(value_26):
+                                        value_26 = 0
+                                    elif math.isinf(value_26):
+                                        value_26 = ((1 << 64) - 1) if value_26 > 0 else 0
+                                    else:
+                                        value_26 = int(value_26)
+                                    value_27 = int(value_26) & ((1 << 64) - 1)
+                                    if value_27 < 0 or value_27 >= len(value_24.cells):
+                                        raise PortableFault(1, None)
+                                    value_28 = value_24.cells[value_27].get()
+                                    value_29 = value_28 <= 122.0
+                                    value_22 = value_29
+                                if value_22:
+                                    try:
+                                        value_30 = None
+                                        try:
+                                            value_32 = local_t2p_l4_683efe3e44_4.get()
+                                            if value_32 is None:
+                                                raise PortableFault(1, None)
+                                            value_33 = value_32.get()
+                                            value_31 = value_33
+                                        except PortableFault as value_34:
+                                            value_30 = value_34
+                                            value_31 = None
+                                        value_35 = local_t2p_l5_b0cb50bf84_5
+                                        value_36 = value_35
+                                        if math.isnan(value_36):
+                                            value_36 = 0
+                                        elif math.isinf(value_36):
+                                            value_36 = ((1 << 64) - 1) if value_36 > 0 else 0
+                                        else:
+                                            value_36 = int(value_36)
+                                        value_37 = int(value_36) & ((1 << 64) - 1)
+                                        value_38 = local_t2p_l4_683efe3e44_4.get()
+                                        if value_38 is None:
+                                            raise PortableFault(1, None)
+                                        value_39 = value_38.get()
+                                        value_40 = local_t2p_l5_b0cb50bf84_5
+                                        value_41 = value_40
+                                        if math.isnan(value_41):
+                                            value_41 = 0
+                                        elif math.isinf(value_41):
+                                            value_41 = ((1 << 64) - 1) if value_41 > 0 else 0
+                                        else:
+                                            value_41 = int(value_41)
+                                        value_42 = int(value_41) & ((1 << 64) - 1)
+                                        if value_42 < 0 or value_42 >= len(value_39.cells):
+                                            raise PortableFault(1, None)
+                                        value_43 = value_39.cells[value_42].get()
+                                        value_44 = value_43 - 32.0
+                                        if value_30 is not None:
+                                            raise value_30
+                                        if value_37 < 0 or value_37 >= len(value_31.cells):
+                                            raise PortableFault(1, None)
+                                        value_31.cells[value_37].value = value_44
+                                    finally:
+                                        _roots.heap.poll()
+                                else:
+                                    pass
+                        except _Continue:
+                            pass
+                        except _Break:
+                            break
+                        try:
+                            try:
+                                value_45 = local_t2p_l5_b0cb50bf84_5
+                                value_46 = value_45 + 1.0
+                                local_t2p_l5_b0cb50bf84_5 = value_46
+                            finally:
+                                _roots.heap.poll()
+                        except _Continue:
+                            continue
+                        except _Break:
+                            break
+            with _roots.heap.statement_context:
+                value_47 = local_t2p_l4_683efe3e44_4.get()
+                _roots.operands[-1].append(value_47)
+                value_48 = _Cell(value_47)
+                _roots.operands[-1].append(value_48)
+                value_49 = _Cell(0.0)
+                _roots.operands[-1].append(value_49)
+                value_50 = local_t2p_l4_683efe3e44_4.get()
+                _roots.operands[-1].append(value_50)
+                if value_50 is None:
+                    raise PortableFault(1, None)
+                value_51 = value_50.get()
+                _roots.operands[-1].append(value_51)
+                value_52 = _roots.keep(len(value_51.cells))
+                value_53 = int(value_52) & ((1 << 64) - 1)
+                value_54 = float(value_53)
+                value_55 = _Cell(value_54)
+                _roots.operands[-1].append(value_55)
+                value_56 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Stri_642b9d4860(state, value_48, value_49, value_55)
+                return value_56
+            with _roots.heap.statement_context:
+                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            return None
+        except _Return as returned:
+            return returned.value

@@ -1,0 +1,27 @@
+{
+  "schema": "direct-python-source-map-v1",
+  "symbols": [
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f7765625f73656d616e746963735f62726f777365725f61736369695f7473_s6a7342726f7773657241736369694c6f7765725f313630",
+      "module": "browser_ascii",
+      "python_module": "pcc_web.units.browser_ascii",
+      "python_name": "fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653",
+      "source_file": "/sources/pcc-web/semantics/browser_ascii.ts",
+      "symbol": "jsBrowserAsciiLower_160",
+      "type_arguments": [],
+      "unit": "pcc_web_semantics_browser_ascii_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f7765625f73656d616e746963735f62726f777365725f61736369695f7473_s6a7342726f77736572417363696955707065725f333639",
+      "module": "browser_ascii",
+      "python_module": "pcc_web.units.browser_ascii",
+      "python_name": "fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457",
+      "source_file": "/sources/pcc-web/semantics/browser_ascii.ts",
+      "symbol": "jsBrowserAsciiUpper_369",
+      "type_arguments": [],
+      "unit": "pcc_web_semantics_browser_ascii_ts"
+    }
+  ]
+}

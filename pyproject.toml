@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-web"
+version = "0.1.0a0"
+description = "ASCII casing and browser document services for the PCC renderer"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["pcc-js==0.1.0a0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["pcc_web"]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/pcc-web"
+Issues = "https://github.com/allstoalls/pcc-web/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pcc_web", "/README.md", "/LICENSE", "/pyproject.toml", "/translation/*-reference.json", "/tests"]
