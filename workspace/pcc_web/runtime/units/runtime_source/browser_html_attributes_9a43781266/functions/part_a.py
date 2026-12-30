@@ -3,11 +3,13 @@ import math
 import struct
 import sys
 
-from pcc_web.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_web.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _leave, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_web.runtime import _values as _storage
 _linked_fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef = False
-def fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef(state, local_t2p_l51_495981ac44_0) -> None:
+def fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef(state, local_t2p_l51_495981ac44_0, _by_value=False) -> None:
     "Generated function: fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef"
+    if not _by_value:
+        local_t2p_l51_495981ac44_0 = local_t2p_l51_495981ac44_0._value if not local_t2p_l51_495981ac44_0._state else local_t2p_l51_495981ac44_0.get()
     global _linked_fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef, unit_1b146fe98089, unit_557cc4ea44b0, unit_7dbcdaa0f0fa, unit_b4af222421c8, unit_c4871a41a0ae
     if not _linked_fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef:
         from pcc_web.runtime.units.runtime_source import browser_members_17f215ea43 as unit_1b146fe98089
@@ -16,1268 +18,675 @@ def fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef(state, local_t2p_l51_
         from pcc_web.runtime.units.runtime_source.browser_html_attributes_9a43781266.functions import part_4 as unit_b4af222421c8
         from pcc_web.runtime.units.runtime_source.browser_html_attributes_9a43781266.functions import part_1 as unit_c4871a41a0ae
         _linked_fn_t2p_rt_browser_html_attributes_ts_metaPr_22392494ef = True
-    with state._heap.frame(state, (local_t2p_l51_495981ac44_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l51_495981ac44_0.get()
-                _stmt_stack[-1].append(value_2)
-                value_3 = _Cell(value_2)
-                _stmt_stack[-1].append(value_3)
-                value_4 = _Cell("HTMLMetaElement")
-                _stmt_stack[-1].append(value_4)
-                value_5 = _Cell(True)
-                _stmt_stack[-1].append(value_5)
-                value_6 = unit_557cc4ea44b0.fn_t2p_rt_browser_dom_ts_jsBrowserDomClass__3cc95699f3(state, value_3, value_4, value_5)
-                _stmt_stack[-1].append(value_6)
-                local_t2p_l52_4223434bf1_6 = value_6
-                _roots.scopes[-1].append(local_t2p_l52_4223434bf1_6)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_8 = local_t2p_l51_495981ac44_0.get()
-                _stmt_stack[-1].append(value_8)
+    try:
+        value_2 = local_t2p_l51_495981ac44_0
+        value_3 = unit_557cc4ea44b0.fn_t2p_rt_browser_dom_ts_jsBrowserDomClass__def2b30991(state, value_2, "HTMLMetaElement", True, True)
+        local_t2p_l52_4223434bf1_3 = value_3
+        value_5 = local_t2p_l51_495981ac44_0
+        value_6 = _Cell(value_5)
+        def value_7(capture0):
+            def invoke(argument1):
+                return unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951(state, capture0, _Cell(argument1))
+            def clone():
+                value_8 = capture0._value if not capture0._state else capture0.get()
                 value_9 = _Cell(value_8)
-                _stmt_stack[-1].append(value_9)
-                def value_10(capture0):
-                    def invoke(argument1):
-                        return unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951(state, capture0, _Cell(argument1))
+                return value_7(value_9)
+            return _Function(unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951, invoke, clone, state._function_code(unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951), (state, capture0,))
+        value_10 = value_7(value_6)
+        local_t2p_l53_5fc9cb59f5_10 = value_10
+        value_12 = [_Cell(item) for item in ("name", "content", "httpEquiv", "media", "scheme",)]
+        value_13 = _Vector(value_12, 5)
+        local_t2p_l54_0591951947_13 = _Cell(value_13)
+        value_15 = local_t2p_l54_0591951947_13
+        value_16 = value_15
+        local_t2p_l55_88de113ff7_16 = value_16
+        local_t2p_l56_3eec12e389_17 = 0.0
+        while True:
+            value_19 = local_t2p_l56_3eec12e389_17
+            value_20 = local_t2p_l55_88de113ff7_16
+            if value_20 is None:
+                raise PortableFault(1, None)
+            value_21 = value_20._value if not value_20._state else value_20.get()
+            value_22 = len(value_21.cells)
+            value_23 = int(value_22) & ((1 << 64) - 1)
+            value_24 = float(value_23)
+            value_25 = value_19 < value_24
+            value_26 = value_25
+            if not value_26:
+                break
+            try:
+                value_27 = local_t2p_l55_88de113ff7_16
+                if value_27 is None:
+                    raise PortableFault(1, None)
+                value_28 = value_27._value if not value_27._state else value_27.get()
+                value_29 = local_t2p_l56_3eec12e389_17
+                value_30 = value_29
+                if math.isnan(value_30):
+                    value_30 = 0
+                elif math.isinf(value_30):
+                    value_30 = ((1 << 64) - 1) if value_30 > 0 else 0
+                else:
+                    value_30 = int(value_30)
+                value_31 = int(value_30) & ((1 << 64) - 1)
+                if value_31 < 0 or value_31 >= len(value_28.cells):
+                    raise PortableFault(1, None)
+                value_32 = value_28.cells[value_31]
+                value_32 = value_32._value if not value_32._state else value_32.get()
+                local_t2p_l57_b6d032597d_32 = value_32
+                value_34 = local_t2p_l57_b6d032597d_32
+                value_35 = value_34 == "httpEquiv"
+                if value_35:
+                    value_36 = "http-equiv"
+                else:
+                    value_37 = local_t2p_l57_b6d032597d_32
+                    value_36 = value_37
+                local_t2p_l58_6c79e4146d_37 = value_36
+                value_39 = local_t2p_l52_4223434bf1_3
+                value_40 = local_t2p_l57_b6d032597d_32
+                value_41 = local_t2p_l51_495981ac44_0
+                value_42 = _Cell(value_41)
+                value_43 = local_t2p_l53_5fc9cb59f5_10
+                value_44 = _Cell(value_43)
+                value_45 = local_t2p_l58_6c79e4146d_37
+                value_46 = _Cell(value_45)
+                def value_47(capture0, capture1, capture2):
+                    def invoke(argument3, argument4):
+                        return unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded(state, capture0, capture1, capture2, _Cell(argument3), _Cell(argument4))
                     def clone():
-                        value_11 = capture0.get()
-                        value_12 = _Cell(value_11)
-                        return value_10(value_12)
-                    return _Function(unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951, invoke, clone, state._function_code(unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_t2p_st_15cbb51951), (state, capture0,))
-                value_13 = _roots.keep(value_10(value_9))
-                local_t2p_l53_5fc9cb59f5_13 = value_13
-                _roots.scopes[-1].append(local_t2p_l53_5fc9cb59f5_13)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
+                        value_48 = capture0._value if not capture0._state else capture0.get()
+                        value_49 = _Cell(value_48)
+                        value_50 = capture1._value if not capture1._state else capture1.get()
+                        value_51 = value_50.clone() if value_50 is not None else None
+                        value_52 = _Cell(value_51)
+                        value_53 = capture2._value if not capture2._state else capture2.get()
+                        value_54 = _Cell(value_53)
+                        return value_47(value_49, value_52, value_54)
+                    return _Function(unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded, invoke, clone, state._function_code(unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded), (state, capture0, capture1, capture2,))
+                value_55 = value_47(value_42, value_44, value_46)
+                value_56 = unit_1b146fe98089.fn_t2p_rt_browser_members_ts_jsBrowserMembe_df0e41c5be(state, value_39, "HTMLMetaElement.prototype", value_40, "get", value_55, True)
+                value_57 = local_t2p_l52_4223434bf1_3
+                value_58 = local_t2p_l57_b6d032597d_32
+                value_59 = local_t2p_l51_495981ac44_0
+                value_60 = _Cell(value_59)
+                value_61 = local_t2p_l53_5fc9cb59f5_10
+                value_62 = _Cell(value_61)
+                value_63 = local_t2p_l57_b6d032597d_32
+                value_64 = _Cell(value_63)
+                value_65 = local_t2p_l58_6c79e4146d_37
+                value_66 = _Cell(value_65)
+                def value_67(capture0, capture1, capture2, capture3):
+                    def invoke(argument4, argument5):
+                        return unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af(state, capture0, capture1, capture2, capture3, _Cell(argument4), _Cell(argument5))
+                    def clone():
+                        value_68 = capture0._value if not capture0._state else capture0.get()
+                        value_69 = _Cell(value_68)
+                        value_70 = capture1._value if not capture1._state else capture1.get()
+                        value_71 = value_70.clone() if value_70 is not None else None
+                        value_72 = _Cell(value_71)
+                        value_73 = capture2._value if not capture2._state else capture2.get()
+                        value_74 = _Cell(value_73)
+                        value_75 = capture3._value if not capture3._state else capture3.get()
+                        value_76 = _Cell(value_75)
+                        return value_67(value_69, value_72, value_74, value_76)
+                    return _Function(unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af, invoke, clone, state._function_code(unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af), (state, capture0, capture1, capture2, capture3,))
+                value_77 = value_67(value_60, value_62, value_64, value_66)
+                value_78 = unit_1b146fe98089.fn_t2p_rt_browser_members_ts_jsBrowserMembe_df0e41c5be(state, value_57, "HTMLMetaElement.prototype", value_58, "set", value_77, True)
+            except _Continue:
+                pass
+            except _Break:
+                break
             try:
-                with _roots.heap.scope_context:
-                    try:
-                        value_15 = [_Cell(item) for item in ("name", "content", "httpEquiv", "media", "scheme",)]
-                        value_16 = _Vector(value_15, 5)
-                        local_t2p_l54_0591951947_16 = _roots.bind(_Cell(value_16))
-                    finally:
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    value_18 = _roots.keep(local_t2p_l54_0591951947_16)
-                    value_19 = value_18
-                local_t2p_l55_88de113ff7_19 = value_19
-                _roots.scopes[-1].append(local_t2p_l55_88de113ff7_19)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                try:
-                    local_t2p_l56_3eec12e389_20 = 0.0
-                finally:
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-                _stmt_stack.append([])
-                try:
-                    while True:
-                        try:
-                            value_22 = local_t2p_l56_3eec12e389_20
-                            value_23 = local_t2p_l55_88de113ff7_19
-                            if value_23 is None:
-                                raise PortableFault(1, None)
-                            value_24 = value_23.get()
-                            value_25 = len(value_24.cells)
-                            value_26 = int(value_25) & ((1 << 64) - 1)
-                            value_27 = float(value_26)
-                            value_28 = value_22 < value_27
-                            value_29 = value_28
-                        finally:
-                            if _stmt_heap.tables:
-                                _stmt_heap.work += 1
-                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                    _stmt_heap.collect()
-                        if not value_29:
-                            break
-                        try:
-                            try:
-                                value_30 = local_t2p_l55_88de113ff7_19
-                                if value_30 is None:
-                                    raise PortableFault(1, None)
-                                value_31 = value_30.get()
-                                value_32 = local_t2p_l56_3eec12e389_20
-                                value_33 = value_32
-                                if math.isnan(value_33):
-                                    value_33 = 0
-                                elif math.isinf(value_33):
-                                    value_33 = ((1 << 64) - 1) if value_33 > 0 else 0
-                                else:
-                                    value_33 = int(value_33)
-                                value_34 = int(value_33) & ((1 << 64) - 1)
-                                if value_34 < 0 or value_34 >= len(value_31.cells):
-                                    raise PortableFault(1, None)
-                                value_35 = value_31.cells[value_34].get()
-                                local_t2p_l57_b6d032597d_35 = value_35
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            _stmt_stack.append([])
-                            try:
-                                value_37 = local_t2p_l57_b6d032597d_35
-                                value_38 = value_37 == "httpEquiv"
-                                if value_38:
-                                    value_39 = "http-equiv"
-                                else:
-                                    value_40 = local_t2p_l57_b6d032597d_35
-                                    value_39 = value_40
-                                local_t2p_l58_6c79e4146d_40 = value_39
-                            except (_Return, _Thrown) as _stmt_error:
-                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                    _stmt_stack[-2].append(_stmt_error.value)
-                                raise
-                            finally:
-                                _stmt_stack.pop()
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            _stmt_stack.append([])
-                            try:
-                                value_42 = local_t2p_l52_4223434bf1_6
-                                value_43 = _Cell(value_42)
-                                _stmt_stack[-1].append(value_43)
-                                value_44 = _Cell("HTMLMetaElement.prototype")
-                                _stmt_stack[-1].append(value_44)
-                                value_45 = local_t2p_l57_b6d032597d_35
-                                value_46 = _Cell(value_45)
-                                _stmt_stack[-1].append(value_46)
-                                value_47 = _Cell("get")
-                                _stmt_stack[-1].append(value_47)
-                                value_48 = local_t2p_l51_495981ac44_0.get()
-                                _stmt_stack[-1].append(value_48)
-                                value_49 = _Cell(value_48)
-                                _stmt_stack[-1].append(value_49)
-                                value_50 = local_t2p_l53_5fc9cb59f5_13
-                                value_51 = _Cell(value_50)
-                                _stmt_stack[-1].append(value_51)
-                                value_52 = local_t2p_l58_6c79e4146d_40
-                                value_53 = _Cell(value_52)
-                                _stmt_stack[-1].append(value_53)
-                                def value_54(capture0, capture1, capture2):
-                                    def invoke(argument3, argument4):
-                                        return unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded(state, capture0, capture1, capture2, _Cell(argument3), _Cell(argument4))
-                                    def clone():
-                                        value_55 = capture0.get()
-                                        value_56 = _Cell(value_55)
-                                        value_57 = capture1.get()
-                                        value_58 = value_57.clone() if value_57 is not None else None
-                                        value_59 = _Cell(value_58)
-                                        value_60 = capture2.get()
-                                        value_61 = _Cell(value_60)
-                                        return value_54(value_56, value_59, value_61)
-                                    return _Function(unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded, invoke, clone, state._function_code(unit_b4af222421c8.fn_t2p_rt_browser_html_attributes_ts_t2p_st_642dcfdded), (state, capture0, capture1, capture2,))
-                                value_62 = _roots.keep(value_54(value_49, value_51, value_53))
-                                value_63 = _Cell(value_62)
-                                _stmt_stack[-1].append(value_63)
-                                value_64 = unit_1b146fe98089.fn_t2p_rt_browser_members_ts_jsBrowserMembe_df0e41c5be(state, value_43, value_44, value_46, value_47, value_63)
-                                _stmt_stack[-1].append(value_64)
-                            except (_Return, _Thrown) as _stmt_error:
-                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                    _stmt_stack[-2].append(_stmt_error.value)
-                                raise
-                            finally:
-                                _stmt_stack.pop()
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            _stmt_stack.append([])
-                            try:
-                                value_65 = local_t2p_l52_4223434bf1_6
-                                value_66 = _Cell(value_65)
-                                _stmt_stack[-1].append(value_66)
-                                value_67 = _Cell("HTMLMetaElement.prototype")
-                                _stmt_stack[-1].append(value_67)
-                                value_68 = local_t2p_l57_b6d032597d_35
-                                value_69 = _Cell(value_68)
-                                _stmt_stack[-1].append(value_69)
-                                value_70 = _Cell("set")
-                                _stmt_stack[-1].append(value_70)
-                                value_71 = local_t2p_l51_495981ac44_0.get()
-                                _stmt_stack[-1].append(value_71)
-                                value_72 = _Cell(value_71)
-                                _stmt_stack[-1].append(value_72)
-                                value_73 = local_t2p_l53_5fc9cb59f5_13
-                                value_74 = _Cell(value_73)
-                                _stmt_stack[-1].append(value_74)
-                                value_75 = local_t2p_l57_b6d032597d_35
-                                value_76 = _Cell(value_75)
-                                _stmt_stack[-1].append(value_76)
-                                value_77 = local_t2p_l58_6c79e4146d_40
-                                value_78 = _Cell(value_77)
-                                _stmt_stack[-1].append(value_78)
-                                def value_79(capture0, capture1, capture2, capture3):
-                                    def invoke(argument4, argument5):
-                                        return unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af(state, capture0, capture1, capture2, capture3, _Cell(argument4), _Cell(argument5))
-                                    def clone():
-                                        value_80 = capture0.get()
-                                        value_81 = _Cell(value_80)
-                                        value_82 = capture1.get()
-                                        value_83 = value_82.clone() if value_82 is not None else None
-                                        value_84 = _Cell(value_83)
-                                        value_85 = capture2.get()
-                                        value_86 = _Cell(value_85)
-                                        value_87 = capture3.get()
-                                        value_88 = _Cell(value_87)
-                                        return value_79(value_81, value_84, value_86, value_88)
-                                    return _Function(unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af, invoke, clone, state._function_code(unit_c4871a41a0ae.fn_t2p_rt_browser_html_attributes_ts_t2p_st_e4c95176af), (state, capture0, capture1, capture2, capture3,))
-                                value_89 = _roots.keep(value_79(value_72, value_74, value_76, value_78))
-                                value_90 = _Cell(value_89)
-                                _stmt_stack[-1].append(value_90)
-                                value_91 = unit_1b146fe98089.fn_t2p_rt_browser_members_ts_jsBrowserMembe_df0e41c5be(state, value_66, value_67, value_69, value_70, value_90)
-                                _stmt_stack[-1].append(value_91)
-                            except (_Return, _Thrown) as _stmt_error:
-                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                    _stmt_stack[-2].append(_stmt_error.value)
-                                raise
-                            finally:
-                                _stmt_stack.pop()
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                        except _Continue:
-                            pass
-                        except _Break:
-                            break
-                        try:
-                            try:
-                                value_92 = local_t2p_l56_3eec12e389_20
-                                value_93 = value_92 + 1.0
-                                local_t2p_l56_3eec12e389_20 = value_93
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                        except _Continue:
-                            continue
-                        except _Break:
-                            break
-                except (_Return, _Thrown) as _stmt_error:
-                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                        _stmt_stack[-2].append(_stmt_error.value)
-                    raise
-                finally:
-                    _stmt_stack.pop()
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+                value_79 = local_t2p_l56_3eec12e389_17
+                value_80 = value_79 + 1.0
+                local_t2p_l56_3eec12e389_17 = value_80
+            except _Continue:
+                continue
+            except _Break:
+                break
+        return None
+    except _Return as returned:
+        return returned.value
 
 _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8 = False
-def fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8(state, local_t2p_l222_6f0d581dde_0, local_t2p_l223_5ab93ccfa9_1, local_t2p_l224_cf6aece5de_2, local_t2p_l225_a8efe57cb0_3):
+def fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8(state, local_t2p_l222_6f0d581dde_0, local_t2p_l223_5ab93ccfa9_1, local_t2p_l224_cf6aece5de_2, local_t2p_l225_a8efe57cb0_3, _by_value=False):
     "Generated function: fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8"
-    global _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8, unit_557cc4ea44b0, unit_978244ecfe9e, unit_ac2a4879f67a, unit_bc6bfd611a40
+    if not _by_value:
+        local_t2p_l222_6f0d581dde_0 = local_t2p_l222_6f0d581dde_0._value if not local_t2p_l222_6f0d581dde_0._state else local_t2p_l222_6f0d581dde_0.get()
+        local_t2p_l223_5ab93ccfa9_1 = local_t2p_l223_5ab93ccfa9_1._value if not local_t2p_l223_5ab93ccfa9_1._state else local_t2p_l223_5ab93ccfa9_1.get()
+        local_t2p_l224_cf6aece5de_2 = local_t2p_l224_cf6aece5de_2._value if not local_t2p_l224_cf6aece5de_2._state else local_t2p_l224_cf6aece5de_2.get()
+        local_t2p_l225_a8efe57cb0_3 = local_t2p_l225_a8efe57cb0_3._value if not local_t2p_l225_a8efe57cb0_3._state else local_t2p_l225_a8efe57cb0_3.get()
+    global _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8, unit_557cc4ea44b0, unit_ac73ed8aef22, unit_bc6bfd611a40, unit_f3e69b8f1871
     if not _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8:
         from pcc_web.runtime.units.runtime_source import browser_dom_e0c9b90fc1 as unit_557cc4ea44b0
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_2 as unit_978244ecfe9e
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_8 as unit_ac73ed8aef22
         from pcc_web.runtime.units.runtime_source import dom_document_3663275f73 as unit_bc6bfd611a40
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
         _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_ee783aa2c8 = True
-    with state._heap.frame(state, (local_t2p_l222_6f0d581dde_0, local_t2p_l223_5ab93ccfa9_1, local_t2p_l224_cf6aece5de_2, local_t2p_l225_a8efe57cb0_3,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_5 = local_t2p_l225_a8efe57cb0_3.get()
-                _stmt_stack[-1].append(value_5)
-                value_6 = value_5.tag
-                value_7 = value_6 == 4
-                if value_7:
-                    value_9 = local_t2p_l225_a8efe57cb0_3.get()
-                    _stmt_stack[-1].append(value_9)
-                    if value_9.tag != 4:
-                        raise PortableFault(1, None)
-                    value_10 = value_9._read(0)
-                    value_11 = _Cell(value_10)
-                    _stmt_stack[-1].append(value_11)
-                    value_12 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_arrayIndex_51044____e22b0f05e0(state, value_11)
-                    value_8 = value_12
-                else:
-                    value_13 = -(1.0)
-                    value_8 = value_13
-                local_t2p_l226_6c9e9c148d_13 = value_8
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_15 = local_t2p_l223_5ab93ccfa9_1.get()
-                value_16 = value_15 < 0.0
-                if value_16:
-                    value_18 = local_t2p_l224_cf6aece5de_2.get()
-                    _stmt_stack[-1].append(value_18)
-                    value_17 = value_18
-                else:
-                    value_19 = local_t2p_l222_6f0d581dde_0.get()
-                    _stmt_stack[-1].append(value_19)
-                    if value_19 is None:
-                        raise PortableFault(1, None)
-                    value_20 = value_19.get()
-                    _stmt_stack[-1].append(value_20)
-                    value_21 = (value_20._fields[0].get() if value_20._addressed & (1 << 0) else value_20._fields[0])
-                    _stmt_stack[-1].append(value_21)
-                    value_22 = _Cell(value_21)
-                    _stmt_stack[-1].append(value_22)
-                    value_23 = local_t2p_l223_5ab93ccfa9_1.get()
-                    value_24 = _Cell(value_23)
-                    _stmt_stack[-1].append(value_24)
-                    value_25 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomNode_3168____bb1eee90e3(state, value_22, value_24)
-                    _stmt_stack[-1].append(value_25)
-                    if value_25 is None:
-                        raise PortableFault(1, None)
-                    value_26 = value_25.get()
-                    _stmt_stack[-1].append(value_26)
-                    value_27 = (value_26._fields[6].get() if value_26._addressed & (1 << 6) else value_26._fields[6])
-                    _stmt_stack[-1].append(value_27)
-                    value_17 = value_27
-                local_t2p_l227_2d4d13c241_27 = value_17
-                _roots.scopes[-1].append(local_t2p_l227_2d4d13c241_27)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_29 = local_t2p_l226_6c9e9c148d_13
-                value_30 = value_29 >= 0.0
-                value_31 = value_30
-                if value_30:
-                    value_32 = local_t2p_l226_6c9e9c148d_13
-                    value_33 = local_t2p_l227_2d4d13c241_27
-                    if value_33 is None:
-                        raise PortableFault(1, None)
-                    value_34 = value_33.get()
-                    _stmt_stack[-1].append(value_34)
-                    value_35 = len(value_34.cells)
-                    value_36 = int(value_35) & ((1 << 64) - 1)
-                    value_37 = float(value_36)
-                    value_38 = value_32 < value_37
-                    value_31 = value_38
-                if value_31:
-                    value_40 = local_t2p_l222_6f0d581dde_0.get()
-                    _stmt_stack[-1].append(value_40)
-                    value_41 = _Cell(value_40)
-                    _stmt_stack[-1].append(value_41)
-                    value_42 = local_t2p_l227_2d4d13c241_27
-                    if value_42 is None:
-                        raise PortableFault(1, None)
-                    value_43 = value_42.get()
-                    _stmt_stack[-1].append(value_43)
-                    value_44 = local_t2p_l226_6c9e9c148d_13
-                    value_45 = value_44
-                    if math.isnan(value_45):
-                        value_45 = 0
-                    elif math.isinf(value_45):
-                        value_45 = ((1 << 64) - 1) if value_45 > 0 else 0
-                    else:
-                        value_45 = int(value_45)
-                    value_46 = int(value_45) & ((1 << 64) - 1)
-                    if value_46 < 0 or value_46 >= len(value_43.cells):
-                        raise PortableFault(1, None)
-                    value_47 = value_43.cells[value_46].get()
-                    value_48 = _Cell(value_47)
-                    _stmt_stack[-1].append(value_48)
-                    value_49 = unit_557cc4ea44b0.fn_t2p_rt_browser_dom_ts_jsBrowserDomNode_3_00ca9a0c48(state, value_41, value_48)
-                    _stmt_stack[-1].append(value_49)
-                    value_39 = value_49
-                else:
-                    value_50 = unit_978244ecfe9e.fn_t2p_rt_core_ts_jsUndefined_15650____a3c9cf1161(state)
-                    _stmt_stack[-1].append(value_50)
-                    value_39 = value_50
-                _roots.operands[0].append(value_39)
-                return value_39
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+    try:
+        value_5 = local_t2p_l225_a8efe57cb0_3
+        value_6 = value_5.tag
+        value_7 = value_6 == 4
+        if value_7:
+            value_9 = local_t2p_l225_a8efe57cb0_3
+            if value_9.tag != 4:
+                raise PortableFault(1, None)
+            value_10 = (value_9._payload[0] if type(value_9._payload) is tuple else value_9._payload[0].get())
+            value_11 = unit_ac73ed8aef22.fn_t2p_rt_core_ts_arrayIndex_51256____0b201fdadf(state, value_10, True)
+            value_8 = value_11
+        else:
+            value_12 = -(1.0)
+            value_8 = value_12
+        local_t2p_l226_6c9e9c148d_12 = value_8
+        value_14 = local_t2p_l223_5ab93ccfa9_1
+        value_15 = value_14 < 0.0
+        if value_15:
+            value_17 = local_t2p_l224_cf6aece5de_2
+            value_16 = value_17
+        else:
+            value_18 = local_t2p_l222_6f0d581dde_0
+            if value_18 is None:
+                raise PortableFault(1, None)
+            value_19 = value_18._value if not value_18._state else value_18.get()
+            value_20 = (value_19._fields[0].get() if value_19._addressed & (1 << 0) else value_19._fields[0])
+            value_21 = local_t2p_l223_5ab93ccfa9_1
+            value_22 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomNode_3168____bb1eee90e3(state, value_20, value_21, True)
+            if value_22 is None:
+                raise PortableFault(1, None)
+            value_23 = value_22._value if not value_22._state else value_22.get()
+            value_24 = (value_23._fields[6].get() if value_23._addressed & (1 << 6) else value_23._fields[6])
+            value_16 = value_24
+        local_t2p_l227_2d4d13c241_24 = value_16
+        value_26 = local_t2p_l226_6c9e9c148d_12
+        value_27 = value_26 >= 0.0
+        value_28 = value_27
+        if value_27:
+            value_29 = local_t2p_l226_6c9e9c148d_12
+            value_30 = local_t2p_l227_2d4d13c241_24
+            if value_30 is None:
+                raise PortableFault(1, None)
+            value_31 = value_30._value if not value_30._state else value_30.get()
+            value_32 = len(value_31.cells)
+            value_33 = int(value_32) & ((1 << 64) - 1)
+            value_34 = float(value_33)
+            value_35 = value_29 < value_34
+            value_28 = value_35
+        if value_28:
+            value_37 = local_t2p_l222_6f0d581dde_0
+            value_38 = local_t2p_l227_2d4d13c241_24
+            if value_38 is None:
+                raise PortableFault(1, None)
+            value_39 = value_38._value if not value_38._state else value_38.get()
+            value_40 = local_t2p_l226_6c9e9c148d_12
+            value_41 = value_40
+            if math.isnan(value_41):
+                value_41 = 0
+            elif math.isinf(value_41):
+                value_41 = ((1 << 64) - 1) if value_41 > 0 else 0
+            else:
+                value_41 = int(value_41)
+            value_42 = int(value_41) & ((1 << 64) - 1)
+            if value_42 < 0 or value_42 >= len(value_39.cells):
+                raise PortableFault(1, None)
+            value_43 = value_39.cells[value_42]
+            value_43 = value_43._value if not value_43._state else value_43.get()
+            value_44 = unit_557cc4ea44b0.fn_t2p_rt_browser_dom_ts_jsBrowserDomNode_3_8846c6624a(state, value_37, value_43, True)
+            value_36 = value_44
+        else:
+            value_45 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsUndefined_15824____c76ca8912b(state)
+            value_36 = value_45
+        return value_36
+        raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+        return None
+    except _Return as returned:
+        return returned.value
 
 _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d = False
-def fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d(state, local_t2p_l398_6356d2a8f4_0, local_t2p_l399_3667e9a70a_1):
+def fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d(state, local_t2p_l398_6356d2a8f4_0, local_t2p_l399_3667e9a70a_1, _by_value=False):
     "Generated function: fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d"
-    global _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d, unit_232313f05355, unit_f3e69b8f1871
+    if not _by_value:
+        local_t2p_l398_6356d2a8f4_0 = local_t2p_l398_6356d2a8f4_0._value if not local_t2p_l398_6356d2a8f4_0._state else local_t2p_l398_6356d2a8f4_0.get()
+        local_t2p_l399_3667e9a70a_1 = local_t2p_l399_3667e9a70a_1._value if not local_t2p_l399_3667e9a70a_1._state else local_t2p_l399_3667e9a70a_1.get()
+    global _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d, unit_ac2a4879f67a, unit_c5fed1039dd5
     if not _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d:
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_3 as unit_232313f05355
-        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_e as unit_f3e69b8f1871
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_d as unit_ac2a4879f67a
+        from pcc_js.runtime.units.runtime_source.core_ff9330b8ec.functions import part_6 as unit_c5fed1039dd5
         _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_9ceb5dd24d = True
-    with state._heap.frame(state, (local_t2p_l398_6356d2a8f4_0, local_t2p_l399_3667e9a70a_1,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
+    try:
+        local_t2p_l400_502dc902b0_2 = 0.0
+        while True:
+            value_4 = local_t2p_l400_502dc902b0_2
+            value_5 = local_t2p_l398_6356d2a8f4_0
+            if value_5 is None:
+                raise PortableFault(1, None)
+            value_6 = value_5._value if not value_5._state else value_5.get()
+            value_7 = len(value_6.cells)
+            value_8 = int(value_7) & ((1 << 64) - 1)
+            value_9 = float(value_8)
+            value_10 = value_4 < value_9
+            value_11 = value_10
+            if not value_11:
+                break
             try:
-                try:
-                    local_t2p_l400_502dc902b0_2 = 0.0
-                finally:
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-                _stmt_stack.append([])
-                try:
-                    while True:
-                        try:
-                            value_4 = local_t2p_l400_502dc902b0_2
-                            value_5 = local_t2p_l398_6356d2a8f4_0.get()
-                            if value_5 is None:
-                                raise PortableFault(1, None)
-                            value_6 = value_5.get()
-                            value_7 = len(value_6.cells)
-                            value_8 = int(value_7) & ((1 << 64) - 1)
-                            value_9 = float(value_8)
-                            value_10 = value_4 < value_9
-                            value_11 = value_10
-                        finally:
-                            if _stmt_heap.tables:
-                                _stmt_heap.work += 1
-                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                    _stmt_heap.collect()
-                        if not value_11:
-                            break
-                        try:
-                            _stmt_stack.append([])
-                            try:
-                                value_12 = local_t2p_l398_6356d2a8f4_0.get()
-                                _stmt_stack[-1].append(value_12)
-                                if value_12 is None:
-                                    raise PortableFault(1, None)
-                                value_13 = value_12.get()
-                                _stmt_stack[-1].append(value_13)
-                                value_14 = local_t2p_l400_502dc902b0_2
-                                value_15 = value_14
-                                if math.isnan(value_15):
-                                    value_15 = 0
-                                elif math.isinf(value_15):
-                                    value_15 = ((1 << 64) - 1) if value_15 > 0 else 0
-                                else:
-                                    value_15 = int(value_15)
-                                value_16 = int(value_15) & ((1 << 64) - 1)
-                                if value_16 < 0 or value_16 >= len(value_13.cells):
-                                    raise PortableFault(1, None)
-                                value_17 = value_13.cells[value_16].get()
-                                _stmt_stack[-1].append(value_17)
-                                if value_17 is None:
-                                    raise PortableFault(1, None)
-                                value_18 = value_17.get()
-                                _stmt_stack[-1].append(value_18)
-                                value_19 = (value_18._fields[0].get() if value_18._addressed & (1 << 0) else value_18._fields[0])
-                                _stmt_stack[-1].append(value_19)
-                                value_20 = _Cell(value_19)
-                                _stmt_stack[-1].append(value_20)
-                                value_21 = local_t2p_l399_3667e9a70a_1.get()
-                                _stmt_stack[-1].append(value_21)
-                                value_22 = _Cell(value_21)
-                                _stmt_stack[-1].append(value_22)
-                                value_23 = unit_f3e69b8f1871.fn_t2p_rt_core_ts_jsSameValue_137749____3e6d695187(state, value_20, value_22)
-                                if value_23:
-                                    try:
-                                        value_24 = local_t2p_l398_6356d2a8f4_0.get()
-                                        if value_24 is None:
-                                            raise PortableFault(1, None)
-                                        value_25 = value_24.get()
-                                        value_26 = local_t2p_l400_502dc902b0_2
-                                        value_27 = value_26
-                                        if math.isnan(value_27):
-                                            value_27 = 0
-                                        elif math.isinf(value_27):
-                                            value_27 = ((1 << 64) - 1) if value_27 > 0 else 0
-                                        else:
-                                            value_27 = int(value_27)
-                                        value_28 = int(value_27) & ((1 << 64) - 1)
-                                        if value_28 < 0 or value_28 >= len(value_25.cells):
-                                            raise PortableFault(1, None)
-                                        value_29 = value_25.cells[value_28].get()
-                                        _roots.operands[0].append(value_29)
-                                        return value_29
-                                    finally:
-                                        if _stmt_heap.tables:
-                                            _stmt_heap.work += 1
-                                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                _stmt_heap.collect()
-                                else:
-                                    pass
-                            except (_Return, _Thrown) as _stmt_error:
-                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                    _stmt_stack[-2].append(_stmt_error.value)
-                                raise
-                            finally:
-                                _stmt_stack.pop()
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                        except _Continue:
-                            pass
-                        except _Break:
-                            break
-                        try:
-                            try:
-                                value_30 = local_t2p_l400_502dc902b0_2
-                                value_31 = value_30 + 1.0
-                                local_t2p_l400_502dc902b0_2 = value_31
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                        except _Continue:
-                            continue
-                        except _Break:
-                            break
-                except (_Return, _Thrown) as _stmt_error:
-                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                        _stmt_stack[-2].append(_stmt_error.value)
-                    raise
-                finally:
-                    _stmt_stack.pop()
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_32 = _Cell("Illegal invocation")
-                _stmt_stack[-1].append(value_32)
-                value_33 = unit_232313f05355.fn_t2p_rt_core_ts_jsThrowTypeError_114441___fcf785a5c9(state, value_32)
-                _stmt_stack[-1].append(value_33)
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            try:
-                value_34 = local_t2p_l398_6356d2a8f4_0.get()
-                if value_34 is None:
+                value_12 = local_t2p_l398_6356d2a8f4_0
+                if value_12 is None:
                     raise PortableFault(1, None)
-                value_35 = value_34.get()
-                value_36 = 0.0
-                if math.isnan(value_36):
-                    value_36 = 0
-                elif math.isinf(value_36):
-                    value_36 = ((1 << 64) - 1) if value_36 > 0 else 0
+                value_13 = value_12._value if not value_12._state else value_12.get()
+                value_14 = local_t2p_l400_502dc902b0_2
+                value_15 = value_14
+                if math.isnan(value_15):
+                    value_15 = 0
+                elif math.isinf(value_15):
+                    value_15 = ((1 << 64) - 1) if value_15 > 0 else 0
                 else:
-                    value_36 = int(value_36)
-                value_37 = int(value_36) & ((1 << 64) - 1)
-                if value_37 < 0 or value_37 >= len(value_35.cells):
+                    value_15 = int(value_15)
+                value_16 = int(value_15) & ((1 << 64) - 1)
+                if value_16 < 0 or value_16 >= len(value_13.cells):
                     raise PortableFault(1, None)
-                value_38 = value_35.cells[value_37].get()
-                _roots.operands[0].append(value_38)
-                return value_38
-            finally:
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
+                value_17 = value_13.cells[value_16]
+                value_17 = value_17._value if not value_17._state else value_17.get()
+                if value_17 is None:
+                    raise PortableFault(1, None)
+                value_18 = value_17._value if not value_17._state else value_17.get()
+                value_19 = (value_18._fields[0].get() if value_18._addressed & (1 << 0) else value_18._fields[0])
+                value_20 = local_t2p_l399_3667e9a70a_1
+                value_21 = unit_ac2a4879f67a.fn_t2p_rt_core_ts_jsSameValue_138477____031696cdb8(state, value_19, value_20, True)
+                if value_21:
+                    value_22 = local_t2p_l398_6356d2a8f4_0
+                    if value_22 is None:
+                        raise PortableFault(1, None)
+                    value_23 = value_22._value if not value_22._state else value_22.get()
+                    value_24 = local_t2p_l400_502dc902b0_2
+                    value_25 = value_24
+                    if math.isnan(value_25):
+                        value_25 = 0
+                    elif math.isinf(value_25):
+                        value_25 = ((1 << 64) - 1) if value_25 > 0 else 0
+                    else:
+                        value_25 = int(value_25)
+                    value_26 = int(value_25) & ((1 << 64) - 1)
+                    if value_26 < 0 or value_26 >= len(value_23.cells):
+                        raise PortableFault(1, None)
+                    value_27 = value_23.cells[value_26]
+                    value_27 = value_27._value if not value_27._state else value_27.get()
+                    return value_27
+                else:
+                    pass
+            except _Continue:
+                pass
+            except _Break:
+                break
             try:
-                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+                value_28 = local_t2p_l400_502dc902b0_2
+                value_29 = value_28 + 1.0
+                local_t2p_l400_502dc902b0_2 = value_29
+            except _Continue:
+                continue
+            except _Break:
+                break
+        value_30 = unit_c5fed1039dd5.fn_t2p_rt_core_ts_jsThrowTypeError_115169___4685f82cee(state, "Illegal invocation", True)
+        value_31 = local_t2p_l398_6356d2a8f4_0
+        if value_31 is None:
+            raise PortableFault(1, None)
+        value_32 = value_31._value if not value_31._state else value_31.get()
+        value_33 = 0.0
+        if math.isnan(value_33):
+            value_33 = 0
+        elif math.isinf(value_33):
+            value_33 = ((1 << 64) - 1) if value_33 > 0 else 0
+        else:
+            value_33 = int(value_33)
+        value_34 = int(value_33) & ((1 << 64) - 1)
+        if value_34 < 0 or value_34 >= len(value_32.cells):
+            raise PortableFault(1, None)
+        value_35 = value_32.cells[value_34]
+        value_35 = value_35._value if not value_35._state else value_35.get()
+        return value_35
+        raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+        return None
+    except _Return as returned:
+        return returned.value
 
 _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817 = False
-def fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817(state, local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2):
+def fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817(state, local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2, _by_value=False):
     "Generated function: fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817"
+    if not _by_value:
+        local_t2p_l434_82ee72bd7a_0 = local_t2p_l434_82ee72bd7a_0._value if not local_t2p_l434_82ee72bd7a_0._state else local_t2p_l434_82ee72bd7a_0.get()
+        local_t2p_l435_db9aa165d2_1 = local_t2p_l435_db9aa165d2_1._value if not local_t2p_l435_db9aa165d2_1._state else local_t2p_l435_db9aa165d2_1.get()
+        local_t2p_l436_f9299e6a57_2 = local_t2p_l436_f9299e6a57_2._value if not local_t2p_l436_f9299e6a57_2._state else local_t2p_l436_f9299e6a57_2.get()
     global _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817, unit_7dbcdaa0f0fa, unit_bc6bfd611a40
     if not _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817:
         from pcc_web.runtime.units.runtime_source.browser_html_attributes_9a43781266.functions import part_7 as unit_7dbcdaa0f0fa
         from pcc_web.runtime.units.runtime_source import dom_document_3663275f73 as unit_bc6bfd611a40
         _linked_fn_t2p_rt_browser_html_attributes_ts_t2p_st_1729488817 = True
-    with state._heap.frame(state, (local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
+    try:
+        value_4 = _Vector([], 0)
+        local_t2p_l437_889804e607_4 = _Cell(value_4)
+        value_6 = local_t2p_l437_889804e607_4
+        value_7 = value_6
+        local_t2p_l438_aa2616c465_7 = value_7
+        value_9 = local_t2p_l435_db9aa165d2_1
+        value_10 = unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_childr_79a150b6e6(state, value_9, True)
+        local_t2p_l439_3c123da189_10 = value_10
+        local_t2p_l440_8d797c0d3a_11 = 0.0
+        while True:
+            value_13 = local_t2p_l440_8d797c0d3a_11
+            value_14 = local_t2p_l439_3c123da189_10
+            if value_14 is None:
+                raise PortableFault(1, None)
+            value_15 = value_14._value if not value_14._state else value_14.get()
+            value_16 = len(value_15.cells)
+            value_17 = int(value_16) & ((1 << 64) - 1)
+            value_18 = float(value_17)
+            value_19 = value_13 < value_18
+            value_20 = value_19
+            if not value_20:
+                break
             try:
-                with _roots.heap.scope_context:
-                    try:
-                        value_4 = _Vector([], 0)
-                        local_t2p_l437_889804e607_4 = _roots.bind(_Cell(value_4))
-                    finally:
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    value_6 = _roots.keep(local_t2p_l437_889804e607_4)
-                    value_7 = value_6
-                local_t2p_l438_aa2616c465_7 = _roots.bind(_Cell(value_7))
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_9 = local_t2p_l435_db9aa165d2_1.get()
-                _stmt_stack[-1].append(value_9)
-                value_10 = _Cell(value_9)
-                _stmt_stack[-1].append(value_10)
-                value_11 = unit_7dbcdaa0f0fa.fn_t2p_rt_browser_html_attributes_ts_childr_79a150b6e6(state, value_10)
-                _stmt_stack[-1].append(value_11)
-                local_t2p_l439_3c123da189_11 = _roots.bind(_Cell(value_11))
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
+                value_21 = local_t2p_l438_aa2616c465_7
+                if value_21 is None:
+                    raise PortableFault(1, None)
+                value_22 = value_21._value if not value_21._state else value_21.get()
+                value_23 = local_t2p_l440_8d797c0d3a_11
+                local_t2p_l441_8510a59661_23 = value_23
+                value_25 = local_t2p_l441_8510a59661_23
+                value_26 = value_25 == 0.0
+                if value_26:
+                    value_27 = "0"
+                else:
+                    value_28 = local_t2p_l441_8510a59661_23
+                    value_29 = _t2p_float_text(value_28, 64, "Decimal")
+                    value_27 = value_29
+                value_30 = value_27
+                value_31 = "" + value_30
+                value_32 = value_22.capacity
                 try:
-                    local_t2p_l440_8d797c0d3a_12 = 0.0
-                finally:
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-                _stmt_stack.append([])
+                    value_22.cells.append(_Cell(value_31))
+                    value_33 = len(value_22.cells)
+                    value_22.capacity = value_32 if value_33 <= value_32 else max(value_33, max(1, value_32 * 2))
+                    if value_22.capacity != value_32:
+                        value_22.owner = object()
+                except (MemoryError, OverflowError):
+                    raise PortableFault(1, None)
+            except _Continue:
+                pass
+            except _Break:
+                break
+            try:
+                value_34 = local_t2p_l440_8d797c0d3a_11
+                value_35 = value_34 + 1.0
+                local_t2p_l440_8d797c0d3a_11 = value_35
+            except _Continue:
+                continue
+            except _Break:
+                break
+        value_36 = local_t2p_l436_f9299e6a57_2
+        value_37 = not (value_36)
+        if value_37:
+            local_t2p_l442_981916214f_37 = 0.0
+            while True:
+                value_39 = local_t2p_l442_981916214f_37
+                value_40 = local_t2p_l439_3c123da189_10
+                if value_40 is None:
+                    raise PortableFault(1, None)
+                value_41 = value_40._value if not value_40._state else value_40.get()
+                value_42 = len(value_41.cells)
+                value_43 = int(value_42) & ((1 << 64) - 1)
+                value_44 = float(value_43)
+                value_45 = value_39 < value_44
+                value_46 = value_45
+                if not value_46:
+                    break
                 try:
+                    value_47 = local_t2p_l434_82ee72bd7a_0
+                    if value_47 is None:
+                        raise PortableFault(1, None)
+                    value_48 = value_47._value if not value_47._state else value_47.get()
+                    value_49 = (value_48._fields[0].get() if value_48._addressed & (1 << 0) else value_48._fields[0])
+                    value_50 = local_t2p_l439_3c123da189_10
+                    if value_50 is None:
+                        raise PortableFault(1, None)
+                    value_51 = value_50._value if not value_50._state else value_50.get()
+                    value_52 = local_t2p_l442_981916214f_37
+                    value_53 = value_52
+                    if math.isnan(value_53):
+                        value_53 = 0
+                    elif math.isinf(value_53):
+                        value_53 = ((1 << 64) - 1) if value_53 > 0 else 0
+                    else:
+                        value_53 = int(value_53)
+                    value_54 = int(value_53) & ((1 << 64) - 1)
+                    if value_54 < 0 or value_54 >= len(value_51.cells):
+                        raise PortableFault(1, None)
+                    value_55 = value_51.cells[value_54]
+                    value_55 = value_55._value if not value_55._state else value_55.get()
+                    value_56 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomNode_3168____bb1eee90e3(state, value_49, value_55, True)
+                    local_t2p_l443_7cdff1acde_56 = value_56
+                    local_t2p_l444_0c7325cf67_57 = 0.0
                     while True:
-                        try:
-                            value_14 = local_t2p_l440_8d797c0d3a_12
-                            value_15 = local_t2p_l439_3c123da189_11.get()
-                            if value_15 is None:
-                                raise PortableFault(1, None)
-                            value_16 = value_15.get()
-                            value_17 = len(value_16.cells)
-                            value_18 = int(value_17) & ((1 << 64) - 1)
-                            value_19 = float(value_18)
-                            value_20 = value_14 < value_19
-                            value_21 = value_20
-                        finally:
-                            if _stmt_heap.tables:
-                                _stmt_heap.work += 1
-                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                    _stmt_heap.collect()
-                        if not value_21:
+                        value_59 = local_t2p_l444_0c7325cf67_57
+                        value_60 = value_59 < 2.0
+                        value_61 = value_60
+                        if not value_61:
                             break
                         try:
-                            _stmt_stack.append([])
-                            try:
-                                value_22 = local_t2p_l438_aa2616c465_7.get()
-                                _stmt_stack[-1].append(value_22)
-                                if value_22 is None:
+                            value_62 = local_t2p_l444_0c7325cf67_57
+                            value_63 = value_62 == 1.0
+                            value_64 = value_63
+                            if value_63:
+                                value_65 = local_t2p_l443_7cdff1acde_56
+                                if value_65 is None:
                                     raise PortableFault(1, None)
-                                value_23 = value_22.get()
-                                _stmt_stack[-1].append(value_23)
-                                with _roots.heap.scope_context:
+                                value_66 = value_65._value if not value_65._state else value_65.get()
+                                value_67 = (value_66._fields[3].get() if value_66._addressed & (1 << 3) else value_66._fields[3])
+                                value_68 = value_67 != "http://www.w3.org/1999/xhtml"
+                                value_64 = value_68
+                            if value_64:
+                                def value_69():
+                                    nonlocal local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2, local_t2p_l442_981916214f_37, local_t2p_l444_0c7325cf67_57
+                                    raise _Continue()
+                                value_69()
+                            else:
+                                pass
+                            value_70 = local_t2p_l434_82ee72bd7a_0
+                            if value_70 is None:
+                                raise PortableFault(1, None)
+                            value_71 = value_70._value if not value_70._state else value_70.get()
+                            value_72 = (value_71._fields[0].get() if value_71._addressed & (1 << 0) else value_71._fields[0])
+                            value_73 = local_t2p_l439_3c123da189_10
+                            if value_73 is None:
+                                raise PortableFault(1, None)
+                            value_74 = value_73._value if not value_73._state else value_73.get()
+                            value_75 = local_t2p_l442_981916214f_37
+                            value_76 = value_75
+                            if math.isnan(value_76):
+                                value_76 = 0
+                            elif math.isinf(value_76):
+                                value_76 = ((1 << 64) - 1) if value_76 > 0 else 0
+                            else:
+                                value_76 = int(value_76)
+                            value_77 = int(value_76) & ((1 << 64) - 1)
+                            if value_77 < 0 or value_77 >= len(value_74.cells):
+                                raise PortableFault(1, None)
+                            value_78 = value_74.cells[value_77]
+                            value_78 = value_78._value if not value_78._state else value_78.get()
+                            value_79 = local_t2p_l444_0c7325cf67_57
+                            value_80 = value_79 == 0.0
+                            if value_80:
+                                value_81 = "id"
+                            else:
+                                value_81 = "name"
+                            value_82 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomGetAttribute_a2e0ca72b8(state, value_72, value_78, value_81, True)
+                            local_t2p_l445_8af2c7bced_82 = value_82
+                            value_84 = local_t2p_l445_8af2c7bced_82
+                            value_85 = value_84.tag
+                            value_86 = value_85 != 4
+                            value_87 = value_86
+                            if not value_86:
+                                value_88 = local_t2p_l445_8af2c7bced_82
+                                if value_88.tag != 4:
+                                    raise PortableFault(1, None)
+                                value_89 = (value_88._payload[0] if type(value_88._payload) is tuple else value_88._payload[0].get())
+                                value_90 = value_89 == ""
+                                value_87 = value_90
+                            value_91 = value_87
+                            if not value_87:
+                                value_92 = local_t2p_l445_8af2c7bced_82
+                                if value_92.tag != 4:
+                                    raise PortableFault(1, None)
+                                value_93 = (value_92._payload[0] if type(value_92._payload) is tuple else value_92._payload[0].get())
+                                value_94 = value_93 == "length"
+                                value_91 = value_94
+                            value_95 = value_91
+                            if not value_91:
+                                value_96 = local_t2p_l445_8af2c7bced_82
+                                if value_96.tag != 4:
+                                    raise PortableFault(1, None)
+                                value_97 = (value_96._payload[0] if type(value_96._payload) is tuple else value_96._payload[0].get())
+                                value_98 = value_97 == "item"
+                                value_95 = value_98
+                            value_99 = value_95
+                            if not value_95:
+                                value_100 = local_t2p_l445_8af2c7bced_82
+                                if value_100.tag != 4:
+                                    raise PortableFault(1, None)
+                                value_101 = (value_100._payload[0] if type(value_100._payload) is tuple else value_100._payload[0].get())
+                                value_102 = value_101 == "namedItem"
+                                value_99 = value_102
+                            value_103 = value_99
+                            if not value_99:
+                                value_104 = local_t2p_l445_8af2c7bced_82
+                                if value_104.tag != 4:
+                                    raise PortableFault(1, None)
+                                value_105 = (value_104._payload[0] if type(value_104._payload) is tuple else value_104._payload[0].get())
+                                value_106 = value_105 == "constructor"
+                                value_103 = value_106
+                            if value_103:
+                                def value_107():
+                                    nonlocal local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2, local_t2p_l442_981916214f_37, local_t2p_l444_0c7325cf67_57
+                                    raise _Continue()
+                                value_107()
+                            else:
+                                pass
+                            local_t2p_l446_a340583acc_107 = False
+                            def value_109():
+                                nonlocal local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2, local_t2p_l442_981916214f_37, local_t2p_l444_0c7325cf67_57, local_t2p_l446_a340583acc_107
+                                local_t2p_l447_55e12650b7_109 = 0.0
+                                while True:
+                                    value_111 = local_t2p_l447_55e12650b7_109
+                                    value_112 = local_t2p_l438_aa2616c465_7
+                                    if value_112 is None:
+                                        raise PortableFault(1, None)
+                                    value_113 = value_112._value if not value_112._state else value_112.get()
+                                    value_114 = len(value_113.cells)
+                                    value_115 = int(value_114) & ((1 << 64) - 1)
+                                    value_116 = float(value_115)
+                                    value_117 = value_111 < value_116
+                                    value_118 = value_117
+                                    if not value_118:
+                                        break
                                     try:
-                                        value_24 = local_t2p_l440_8d797c0d3a_12
-                                        local_t2p_l441_8510a59661_24 = value_24
-                                    finally:
-                                        if _stmt_heap.tables:
-                                            _stmt_heap.work += 1
-                                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                _stmt_heap.collect()
-                                    value_26 = local_t2p_l441_8510a59661_24
-                                    value_27 = value_26 == 0.0
-                                    if value_27:
-                                        value_28 = "0"
-                                    else:
-                                        value_29 = local_t2p_l441_8510a59661_24
-                                        value_30 = _roots.keep(_t2p_float_text(value_29, 64, "Decimal"))
-                                        value_28 = value_30
-                                    value_31 = _roots.keep(value_28)
-                                value_32 = "" + value_31
-                                value_33 = value_23.capacity
-                                try:
-                                    value_23.cells.append(_Cell(value_32))
-                                    value_34 = len(value_23.cells)
-                                    value_23.capacity = value_33 if value_34 <= value_33 else max(value_34, max(1, value_33 * 2))
-                                    if value_23.capacity != value_33:
-                                        value_23.owner = object()
-                                except (MemoryError, OverflowError):
-                                    raise PortableFault(1, None)
-                            except (_Return, _Thrown) as _stmt_error:
-                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                    _stmt_stack[-2].append(_stmt_error.value)
-                                raise
-                            finally:
-                                _stmt_stack.pop()
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
+                                        value_119 = local_t2p_l438_aa2616c465_7
+                                        if value_119 is None:
+                                            raise PortableFault(1, None)
+                                        value_120 = value_119._value if not value_119._state else value_119.get()
+                                        value_121 = local_t2p_l447_55e12650b7_109
+                                        value_122 = value_121
+                                        if math.isnan(value_122):
+                                            value_122 = 0
+                                        elif math.isinf(value_122):
+                                            value_122 = ((1 << 64) - 1) if value_122 > 0 else 0
+                                        else:
+                                            value_122 = int(value_122)
+                                        value_123 = int(value_122) & ((1 << 64) - 1)
+                                        if value_123 < 0 or value_123 >= len(value_120.cells):
+                                            raise PortableFault(1, None)
+                                        value_124 = value_120.cells[value_123]
+                                        value_124 = value_124._value if not value_124._state else value_124.get()
+                                        value_125 = local_t2p_l445_8af2c7bced_82
+                                        if value_125.tag != 4:
+                                            raise PortableFault(1, None)
+                                        value_126 = (value_125._payload[0] if type(value_125._payload) is tuple else value_125._payload[0].get())
+                                        value_127 = value_124 == value_126
+                                        if value_127:
+                                            local_t2p_l446_a340583acc_107 = True
+                                        else:
+                                            pass
+                                    except _Continue:
+                                        pass
+                                    except _Break:
+                                        break
+                                    try:
+                                        value_128 = local_t2p_l447_55e12650b7_109
+                                        value_129 = value_128 + 1.0
+                                        local_t2p_l447_55e12650b7_109 = value_129
+                                    except _Continue:
+                                        continue
+                                    except _Break:
+                                        break
+                            value_109()
+                            value_130 = local_t2p_l446_a340583acc_107
+                            value_131 = not (value_130)
+                            if value_131:
+                                def value_132():
+                                    nonlocal local_t2p_l434_82ee72bd7a_0, local_t2p_l435_db9aa165d2_1, local_t2p_l436_f9299e6a57_2, local_t2p_l442_981916214f_37, local_t2p_l444_0c7325cf67_57, local_t2p_l446_a340583acc_107
+                                    value_133 = local_t2p_l438_aa2616c465_7
+                                    if value_133 is None:
+                                        raise PortableFault(1, None)
+                                    value_134 = value_133._value if not value_133._state else value_133.get()
+                                    value_135 = local_t2p_l445_8af2c7bced_82
+                                    if value_135.tag != 4:
+                                        raise PortableFault(1, None)
+                                    value_136 = (value_135._payload[0] if type(value_135._payload) is tuple else value_135._payload[0].get())
+                                    value_137 = value_134.capacity
+                                    try:
+                                        value_134.cells.append(_Cell(value_136))
+                                        value_138 = len(value_134.cells)
+                                        value_134.capacity = value_137 if value_138 <= value_137 else max(value_138, max(1, value_137 * 2))
+                                        if value_134.capacity != value_137:
+                                            value_134.owner = object()
+                                    except (MemoryError, OverflowError):
+                                        raise PortableFault(1, None)
+                                value_132()
+                            else:
+                                pass
                         except _Continue:
                             pass
                         except _Break:
                             break
                         try:
-                            try:
-                                value_35 = local_t2p_l440_8d797c0d3a_12
-                                value_36 = value_35 + 1.0
-                                local_t2p_l440_8d797c0d3a_12 = value_36
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
+                            value_139 = local_t2p_l444_0c7325cf67_57
+                            value_140 = value_139 + 1.0
+                            local_t2p_l444_0c7325cf67_57 = value_140
                         except _Continue:
                             continue
                         except _Break:
                             break
-                except (_Return, _Thrown) as _stmt_error:
-                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                        _stmt_stack[-2].append(_stmt_error.value)
-                    raise
-                finally:
-                    _stmt_stack.pop()
-                    if _stmt_heap.tables:
-                        _stmt_heap.work += 1
-                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                            _stmt_heap.collect()
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            with _roots.heap.statement_context:
-                value_37 = local_t2p_l436_f9299e6a57_2.get()
-                value_38 = not (value_37)
-                if value_38:
-                    with _roots.heap.statement_context:
-                        try:
-                            local_t2p_l442_981916214f_38 = 0.0
-                        finally:
-                            if _stmt_heap.tables:
-                                _stmt_heap.work += 1
-                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                    _stmt_heap.collect()
-                        with _roots.heap.statement_context:
-                            while True:
-                                try:
-                                    value_40 = local_t2p_l442_981916214f_38
-                                    value_41 = local_t2p_l439_3c123da189_11.get()
-                                    if value_41 is None:
-                                        raise PortableFault(1, None)
-                                    value_42 = value_41.get()
-                                    value_43 = len(value_42.cells)
-                                    value_44 = int(value_43) & ((1 << 64) - 1)
-                                    value_45 = float(value_44)
-                                    value_46 = value_40 < value_45
-                                    value_47 = value_46
-                                finally:
-                                    if _stmt_heap.tables:
-                                        _stmt_heap.work += 1
-                                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                                            _stmt_heap.collect()
-                                if not value_47:
-                                    break
-                                try:
-                                    with _roots.heap.scope_context:
-                                        _stmt_stack.append([])
-                                        try:
-                                            value_48 = local_t2p_l434_82ee72bd7a_0.get()
-                                            _stmt_stack[-1].append(value_48)
-                                            if value_48 is None:
-                                                raise PortableFault(1, None)
-                                            value_49 = value_48.get()
-                                            _stmt_stack[-1].append(value_49)
-                                            value_50 = (value_49._fields[0].get() if value_49._addressed & (1 << 0) else value_49._fields[0])
-                                            _stmt_stack[-1].append(value_50)
-                                            value_51 = _Cell(value_50)
-                                            _stmt_stack[-1].append(value_51)
-                                            value_52 = local_t2p_l439_3c123da189_11.get()
-                                            _stmt_stack[-1].append(value_52)
-                                            if value_52 is None:
-                                                raise PortableFault(1, None)
-                                            value_53 = value_52.get()
-                                            _stmt_stack[-1].append(value_53)
-                                            value_54 = local_t2p_l442_981916214f_38
-                                            value_55 = value_54
-                                            if math.isnan(value_55):
-                                                value_55 = 0
-                                            elif math.isinf(value_55):
-                                                value_55 = ((1 << 64) - 1) if value_55 > 0 else 0
-                                            else:
-                                                value_55 = int(value_55)
-                                            value_56 = int(value_55) & ((1 << 64) - 1)
-                                            if value_56 < 0 or value_56 >= len(value_53.cells):
-                                                raise PortableFault(1, None)
-                                            value_57 = value_53.cells[value_56].get()
-                                            value_58 = _Cell(value_57)
-                                            _stmt_stack[-1].append(value_58)
-                                            value_59 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomNode_3168____bb1eee90e3(state, value_51, value_58)
-                                            _stmt_stack[-1].append(value_59)
-                                            local_t2p_l443_7cdff1acde_59 = _roots.bind(_Cell(value_59))
-                                        except (_Return, _Thrown) as _stmt_error:
-                                            if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                                                _stmt_stack[-2].append(_stmt_error.value)
-                                            raise
-                                        finally:
-                                            _stmt_stack.pop()
-                                            if _stmt_heap.tables:
-                                                _stmt_heap.work += 1
-                                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                    _stmt_heap.collect()
-                                        with _roots.heap.statement_context:
-                                            def value_61():
-                                                nonlocal local_t2p_l442_981916214f_38
-                                                try:
-                                                    local_t2p_l444_0c7325cf67_61 = 0.0
-                                                finally:
-                                                    if _stmt_heap.tables:
-                                                        _stmt_heap.work += 1
-                                                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                            _stmt_heap.collect()
-                                                with _roots.heap.statement_context:
-                                                    while True:
-                                                        try:
-                                                            value_63 = local_t2p_l444_0c7325cf67_61
-                                                            value_64 = value_63 < 2.0
-                                                            value_65 = value_64
-                                                        finally:
-                                                            if _stmt_heap.tables:
-                                                                _stmt_heap.work += 1
-                                                                if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                    _stmt_heap.collect()
-                                                        if not value_65:
-                                                            break
-                                                        try:
-                                                            with _roots.heap.scope_context:
-                                                                with _roots.heap.statement_context:
-                                                                    value_66 = local_t2p_l444_0c7325cf67_61
-                                                                    value_67 = value_66 == 1.0
-                                                                    value_68 = value_67
-                                                                    if value_67:
-                                                                        value_69 = local_t2p_l443_7cdff1acde_59.get()
-                                                                        _stmt_stack[-1].append(value_69)
-                                                                        if value_69 is None:
-                                                                            raise PortableFault(1, None)
-                                                                        value_70 = value_69.get()
-                                                                        _stmt_stack[-1].append(value_70)
-                                                                        value_71 = (value_70._fields[3].get() if value_70._addressed & (1 << 3) else value_70._fields[3])
-                                                                        value_72 = value_71 != "http://www.w3.org/1999/xhtml"
-                                                                        value_68 = value_72
-                                                                    if value_68:
-                                                                        with _roots.heap.statement_context:
-                                                                            raise _Continue()
-                                                                    else:
-                                                                        pass
-                                                                with _roots.heap.statement_context:
-                                                                    value_73 = local_t2p_l434_82ee72bd7a_0.get()
-                                                                    _stmt_stack[-1].append(value_73)
-                                                                    if value_73 is None:
-                                                                        raise PortableFault(1, None)
-                                                                    value_74 = value_73.get()
-                                                                    _stmt_stack[-1].append(value_74)
-                                                                    value_75 = (value_74._fields[0].get() if value_74._addressed & (1 << 0) else value_74._fields[0])
-                                                                    _stmt_stack[-1].append(value_75)
-                                                                    value_76 = _Cell(value_75)
-                                                                    _stmt_stack[-1].append(value_76)
-                                                                    value_77 = local_t2p_l439_3c123da189_11.get()
-                                                                    _stmt_stack[-1].append(value_77)
-                                                                    if value_77 is None:
-                                                                        raise PortableFault(1, None)
-                                                                    value_78 = value_77.get()
-                                                                    _stmt_stack[-1].append(value_78)
-                                                                    value_79 = local_t2p_l442_981916214f_38
-                                                                    value_80 = value_79
-                                                                    if math.isnan(value_80):
-                                                                        value_80 = 0
-                                                                    elif math.isinf(value_80):
-                                                                        value_80 = ((1 << 64) - 1) if value_80 > 0 else 0
-                                                                    else:
-                                                                        value_80 = int(value_80)
-                                                                    value_81 = int(value_80) & ((1 << 64) - 1)
-                                                                    if value_81 < 0 or value_81 >= len(value_78.cells):
-                                                                        raise PortableFault(1, None)
-                                                                    value_82 = value_78.cells[value_81].get()
-                                                                    value_83 = _Cell(value_82)
-                                                                    _stmt_stack[-1].append(value_83)
-                                                                    value_84 = local_t2p_l444_0c7325cf67_61
-                                                                    value_85 = value_84 == 0.0
-                                                                    if value_85:
-                                                                        value_86 = "id"
-                                                                    else:
-                                                                        value_86 = "name"
-                                                                    value_87 = _Cell(value_86)
-                                                                    _stmt_stack[-1].append(value_87)
-                                                                    value_88 = unit_bc6bfd611a40.fn_t2p_rt_dom_document_ts_jsDomGetAttribute_a2e0ca72b8(state, value_76, value_83, value_87)
-                                                                    _stmt_stack[-1].append(value_88)
-                                                                    local_t2p_l445_8af2c7bced_88 = value_88
-                                                                    _roots.scopes[-1].append(local_t2p_l445_8af2c7bced_88)
-                                                                with _roots.heap.statement_context:
-                                                                    value_90 = local_t2p_l445_8af2c7bced_88
-                                                                    value_91 = value_90.tag
-                                                                    value_92 = value_91 != 4
-                                                                    value_93 = value_92
-                                                                    if not value_92:
-                                                                        value_94 = local_t2p_l445_8af2c7bced_88
-                                                                        if value_94.tag != 4:
-                                                                            raise PortableFault(1, None)
-                                                                        value_95 = value_94._read(0)
-                                                                        value_96 = value_95 == ""
-                                                                        value_93 = value_96
-                                                                    value_97 = value_93
-                                                                    if not value_93:
-                                                                        value_98 = local_t2p_l445_8af2c7bced_88
-                                                                        if value_98.tag != 4:
-                                                                            raise PortableFault(1, None)
-                                                                        value_99 = value_98._read(0)
-                                                                        value_100 = value_99 == "length"
-                                                                        value_97 = value_100
-                                                                    value_101 = value_97
-                                                                    if not value_97:
-                                                                        value_102 = local_t2p_l445_8af2c7bced_88
-                                                                        if value_102.tag != 4:
-                                                                            raise PortableFault(1, None)
-                                                                        value_103 = value_102._read(0)
-                                                                        value_104 = value_103 == "item"
-                                                                        value_101 = value_104
-                                                                    value_105 = value_101
-                                                                    if not value_101:
-                                                                        value_106 = local_t2p_l445_8af2c7bced_88
-                                                                        if value_106.tag != 4:
-                                                                            raise PortableFault(1, None)
-                                                                        value_107 = value_106._read(0)
-                                                                        value_108 = value_107 == "namedItem"
-                                                                        value_105 = value_108
-                                                                    value_109 = value_105
-                                                                    if not value_105:
-                                                                        value_110 = local_t2p_l445_8af2c7bced_88
-                                                                        if value_110.tag != 4:
-                                                                            raise PortableFault(1, None)
-                                                                        value_111 = value_110._read(0)
-                                                                        value_112 = value_111 == "constructor"
-                                                                        value_109 = value_112
-                                                                    if value_109:
-                                                                        with _roots.heap.statement_context:
-                                                                            raise _Continue()
-                                                                    else:
-                                                                        pass
-                                                                try:
-                                                                    local_t2p_l446_a340583acc_112 = False
-                                                                finally:
-                                                                    if _stmt_heap.tables:
-                                                                        _stmt_heap.work += 1
-                                                                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                            _stmt_heap.collect()
-                                                                with _roots.heap.statement_context:
-                                                                    try:
-                                                                        local_t2p_l447_55e12650b7_113 = 0.0
-                                                                    finally:
-                                                                        if _stmt_heap.tables:
-                                                                            _stmt_heap.work += 1
-                                                                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                                _stmt_heap.collect()
-                                                                    with _roots.heap.statement_context:
-                                                                        while True:
-                                                                            try:
-                                                                                value_115 = local_t2p_l447_55e12650b7_113
-                                                                                value_116 = local_t2p_l438_aa2616c465_7.get()
-                                                                                if value_116 is None:
-                                                                                    raise PortableFault(1, None)
-                                                                                value_117 = value_116.get()
-                                                                                value_118 = len(value_117.cells)
-                                                                                value_119 = int(value_118) & ((1 << 64) - 1)
-                                                                                value_120 = float(value_119)
-                                                                                value_121 = value_115 < value_120
-                                                                                value_122 = value_121
-                                                                            finally:
-                                                                                if _stmt_heap.tables:
-                                                                                    _stmt_heap.work += 1
-                                                                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                                        _stmt_heap.collect()
-                                                                            if not value_122:
-                                                                                break
-                                                                            try:
-                                                                                with _roots.heap.statement_context:
-                                                                                    value_123 = local_t2p_l438_aa2616c465_7.get()
-                                                                                    _stmt_stack[-1].append(value_123)
-                                                                                    if value_123 is None:
-                                                                                        raise PortableFault(1, None)
-                                                                                    value_124 = value_123.get()
-                                                                                    _stmt_stack[-1].append(value_124)
-                                                                                    value_125 = local_t2p_l447_55e12650b7_113
-                                                                                    value_126 = value_125
-                                                                                    if math.isnan(value_126):
-                                                                                        value_126 = 0
-                                                                                    elif math.isinf(value_126):
-                                                                                        value_126 = ((1 << 64) - 1) if value_126 > 0 else 0
-                                                                                    else:
-                                                                                        value_126 = int(value_126)
-                                                                                    value_127 = int(value_126) & ((1 << 64) - 1)
-                                                                                    if value_127 < 0 or value_127 >= len(value_124.cells):
-                                                                                        raise PortableFault(1, None)
-                                                                                    value_128 = value_124.cells[value_127].get()
-                                                                                    value_129 = local_t2p_l445_8af2c7bced_88
-                                                                                    if value_129.tag != 4:
-                                                                                        raise PortableFault(1, None)
-                                                                                    value_130 = value_129._read(0)
-                                                                                    value_131 = value_128 == value_130
-                                                                                    if value_131:
-                                                                                        def value_132():
-                                                                                            nonlocal local_t2p_l442_981916214f_38, local_t2p_l444_0c7325cf67_61, local_t2p_l446_a340583acc_112, local_t2p_l447_55e12650b7_113
-                                                                                            try:
-                                                                                                local_t2p_l446_a340583acc_112 = True
-                                                                                            finally:
-                                                                                                if _stmt_heap.tables:
-                                                                                                    _stmt_heap.work += 1
-                                                                                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                                                        _stmt_heap.collect()
-                                                                                        value_132()
-                                                                                    else:
-                                                                                        pass
-                                                                            except _Continue:
-                                                                                pass
-                                                                            except _Break:
-                                                                                break
-                                                                            try:
-                                                                                try:
-                                                                                    value_133 = local_t2p_l447_55e12650b7_113
-                                                                                    value_134 = value_133 + 1.0
-                                                                                    local_t2p_l447_55e12650b7_113 = value_134
-                                                                                finally:
-                                                                                    if _stmt_heap.tables:
-                                                                                        _stmt_heap.work += 1
-                                                                                        if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                                            _stmt_heap.collect()
-                                                                            except _Continue:
-                                                                                continue
-                                                                            except _Break:
-                                                                                break
-                                                                with _roots.heap.statement_context:
-                                                                    value_135 = local_t2p_l446_a340583acc_112
-                                                                    value_136 = not (value_135)
-                                                                    if value_136:
-                                                                        with _roots.heap.statement_context:
-                                                                            value_137 = local_t2p_l438_aa2616c465_7.get()
-                                                                            _stmt_stack[-1].append(value_137)
-                                                                            if value_137 is None:
-                                                                                raise PortableFault(1, None)
-                                                                            value_138 = value_137.get()
-                                                                            _stmt_stack[-1].append(value_138)
-                                                                            value_139 = local_t2p_l445_8af2c7bced_88
-                                                                            if value_139.tag != 4:
-                                                                                raise PortableFault(1, None)
-                                                                            value_140 = value_139._read(0)
-                                                                            value_141 = value_138.capacity
-                                                                            try:
-                                                                                value_138.cells.append(_Cell(value_140))
-                                                                                value_142 = len(value_138.cells)
-                                                                                value_138.capacity = value_141 if value_142 <= value_141 else max(value_142, max(1, value_141 * 2))
-                                                                                if value_138.capacity != value_141:
-                                                                                    value_138.owner = object()
-                                                                            except (MemoryError, OverflowError):
-                                                                                raise PortableFault(1, None)
-                                                                    else:
-                                                                        pass
-                                                        except _Continue:
-                                                            pass
-                                                        except _Break:
-                                                            break
-                                                        try:
-                                                            try:
-                                                                value_143 = local_t2p_l444_0c7325cf67_61
-                                                                value_144 = value_143 + 1.0
-                                                                local_t2p_l444_0c7325cf67_61 = value_144
-                                                            finally:
-                                                                if _stmt_heap.tables:
-                                                                    _stmt_heap.work += 1
-                                                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                                        _stmt_heap.collect()
-                                                        except _Continue:
-                                                            continue
-                                                        except _Break:
-                                                            break
-                                            value_61()
-                                except _Continue:
-                                    pass
-                                except _Break:
-                                    break
-                                try:
-                                    try:
-                                        value_145 = local_t2p_l442_981916214f_38
-                                        value_146 = value_145 + 1.0
-                                        local_t2p_l442_981916214f_38 = value_146
-                                    finally:
-                                        if _stmt_heap.tables:
-                                            _stmt_heap.work += 1
-                                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                                _stmt_heap.collect()
-                                except _Continue:
-                                    continue
-                                except _Break:
-                                    break
-                else:
+                except _Continue:
                     pass
-            try:
-                value_147 = local_t2p_l438_aa2616c465_7.get()
-                _roots.operands[0].append(value_147)
-                return value_147
-            finally:
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+                except _Break:
+                    break
+                try:
+                    value_141 = local_t2p_l442_981916214f_37
+                    value_142 = value_141 + 1.0
+                    local_t2p_l442_981916214f_37 = value_142
+                except _Continue:
+                    continue
+                except _Break:
+                    break
+        else:
+            pass
+        value_143 = local_t2p_l438_aa2616c465_7
+        return value_143
+        raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+        return None
+    except _Return as returned:
+        return returned.value
 
 def fn_t2p_rt_browser_html_attributes_ts_sequen_d74120aeb9(state):
     "Generated function: fn_t2p_rt_browser_html_attributes_ts_sequen_d74120aeb9"
-    with state._heap.frame(state, ()) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_1 = _roots.keep(_WeakMap(state._heap))
-                _roots.operands[0].append(value_1)
-                return value_1
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+    try:
+        value_1 = _WeakMap(state._heap)
+        return value_1
+        return None
+    except _Return as returned:
+        return returned.value

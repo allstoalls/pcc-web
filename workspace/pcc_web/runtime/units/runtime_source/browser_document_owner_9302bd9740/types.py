@@ -3,10 +3,10 @@ import math
 import struct
 import sys
 
-from pcc_web.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_web.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _leave, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_web.runtime import _values as _storage
-class Type_t2p_rt_browser_document_owner_ts_JsBrows_95f2537624(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f77736572446f63756d656e744f776e65725f33303238"
+class Type_t2p_rt_browser_document_owner_ts_JsBrows_f929129fb3(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f77736572446f63756d656e744f776e65725f33303933"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2, field3, field4, field5, field6, field7, field8, field9, field10, field11, field12, field13, field14, field15, field16):
@@ -81,8 +81,8 @@ class Type_t2p_rt_browser_document_owner_ts_JsBrows_95f2537624(_RecordFields):
     def _slot_retire_9588c4b2e8(self):
         return self._cell(16)
 
-class Type_t2p_rt_browser_document_owner_ts_Registr_9ae59814bf(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526567697374726174696f6e5f3132343832"
+class Type_t2p_rt_browser_document_owner_ts_Registr_2a36a9c3a8(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526567697374726174696f6e5f3132363833"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2, field3, field4, field5, field6, field7, field8, field9):
@@ -129,8 +129,8 @@ class Type_t2p_rt_browser_document_owner_ts_Registr_9ae59814bf(_RecordFields):
     def _slot_detached_88e34e4cdb(self):
         return self._cell(9)
 
-class Type_t2p_rt_browser_document_owner_ts_Observe_7626264008(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4f627365727665725f3132363736"
+class Type_t2p_rt_browser_document_owner_ts_Observe_99b8f16b6b(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4f627365727665725f3132383737"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2, field3, field4):
@@ -157,8 +157,8 @@ class Type_t2p_rt_browser_document_owner_ts_Observe_7626264008(_RecordFields):
     def _slot_pending_62a2fed3d6(self):
         return self._cell(4)
 
-class Type_t2p_rt_browser_document_owner_ts_RecordD_61cd5b7bed(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s5265636f7264446174615f3132373835"
+class Type_t2p_rt_browser_document_owner_ts_RecordD_919191f4a4(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s5265636f7264446174615f3132393836"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2, field3):
@@ -181,8 +181,8 @@ class Type_t2p_rt_browser_document_owner_ts_RecordD_61cd5b7bed(_RecordFields):
     def _slot_old_cba06b5736(self):
         return self._cell(3)
 
-class Type_t2p_rt_browser_document_owner_ts_ResizeW_11689e196f(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a6557617463685f3231333939"
+class Type_t2p_rt_browser_document_owner_ts_ResizeW_6e89ef9acb(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a6557617463685f3231363030"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2, field3):
@@ -205,8 +205,8 @@ class Type_t2p_rt_browser_document_owner_ts_ResizeW_11689e196f(_RecordFields):
     def _slot_height_39e0f5efdc(self):
         return self._cell(3)
 
-class Type_t2p_rt_browser_document_owner_ts_ResizeS_fa42a0aef2(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a65537562736372697074696f6e5f3231343734"
+class Type_t2p_rt_browser_document_owner_ts_ResizeS_62a72cead4(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a65537562736372697074696f6e5f3231363735"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2):
@@ -225,8 +225,8 @@ class Type_t2p_rt_browser_document_owner_ts_ResizeS_fa42a0aef2(_RecordFields):
     def _slot_targets_26cafb9400(self):
         return self._cell(2)
 
-class Type_t2p_rt_browser_document_owner_ts_JsBrows_ce4248e57e(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f77736572526573697a655f3231353635"
+class Type_t2p_rt_browser_document_owner_ts_JsBrows_1d668c1e09(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f77736572526573697a655f3231373636"
     __slots__ = ()
 
     def __init__(self, field0, field1, field2):
@@ -245,12 +245,12 @@ class Type_t2p_rt_browser_document_owner_ts_JsBrows_ce4248e57e(_RecordFields):
     def _slot_retire_9588c4b2e8(self):
         return self._cell(2)
 
-class Type_t2p_rt_browser_document_owner_ts_JsBrows_070fd157ff(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f7773657247656f6d657472795f3236323336"
+class Type_t2p_rt_browser_document_owner_ts_JsBrows_d6172120d3(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s4a7342726f7773657247656f6d657472795f3236343337"
     __slots__ = ()
 
-    def __init__(self, field0, field1, field2):
-        self._fields = [field0, field1, field2]
+    def __init__(self, field0, field1, field2, field3, field4, field5):
+        self._fields = [field0, field1, field2, field3, field4, field5]
         self._addressed = 0
 
     @property
@@ -262,11 +262,23 @@ class Type_t2p_rt_browser_document_owner_ts_JsBrows_070fd157ff(_RecordFields):
         return self._cell(1)
 
     @property
-    def _slot_rect_0a473ebefc(self):
+    def _slot_text_982d9e3eb9(self):
         return self._cell(2)
 
-class Type_t2p_rt_browser_document_owner_ts_RectDat_ecc208b033(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s52656374446174615f3236343130"
+    @property
+    def _slot_scroll_e16a9d4d1c(self):
+        return self._cell(3)
+
+    @property
+    def _slot_pending_62a2fed3d6(self):
+        return self._cell(4)
+
+    @property
+    def _slot_rect_0a473ebefc(self):
+        return self._cell(5)
+
+class Type_t2p_rt_browser_document_owner_ts_RectDat_a74d930364(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s52656374446174615f3236373437"
     __slots__ = ()
 
     def __init__(self, field0, field1):
@@ -281,8 +293,8 @@ class Type_t2p_rt_browser_document_owner_ts_RectDat_ecc208b033(_RecordFields):
     def _slot_values_89445ea08b(self):
         return self._cell(1)
 
-class Type_t2p_rt_browser_document_owner_ts_ResizeD_23fe8ff630(_RecordFields):
-    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a6544656c69766572795f3332373731"
+class Type_t2p_rt_browser_document_owner_ts_ResizeD_6aa23cf080(_RecordFields):
+    "Source record: t2p_u7432705f72745f62726f777365725f646f63756d656e745f6f776e65725f7473_s526573697a6544656c69766572795f3336393631"
     __slots__ = ()
 
     def __init__(self, field0, field1):
