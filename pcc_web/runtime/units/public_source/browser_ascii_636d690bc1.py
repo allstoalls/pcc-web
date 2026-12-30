@@ -13,24 +13,43 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
         from pcc_js.runtime.units.public_source import text_units_c29b368f8d as unit_6995801ca66b
         _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653 = True
     with state._heap.frame(state, (local_t2p_l0_f2d30b3280_0,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 value_2 = local_t2p_l0_f2d30b3280_0.get()
                 value_3 = _Cell(value_2)
-                _roots.operands[-1].append(value_3)
+                _stmt_stack[-1].append(value_3)
                 value_4 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Unit_3c738b4fff(state, value_3)
-                _roots.operands[-1].append(value_4)
-                local_t2p_l1_135d58562b_4 = _roots.bind(_Cell(value_4))
-            with _roots.heap.statement_context:
+                _stmt_stack[-1].append(value_4)
+                local_t2p_l1_135d58562b_4 = value_4
+                _roots.scopes[-1].append(local_t2p_l1_135d58562b_4)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
                 try:
                     local_t2p_l2_2f5406a576_5 = 0.0
                 finally:
-                    _roots.heap.poll()
-                with _roots.heap.statement_context:
+                    if _stmt_heap.tables:
+                        _stmt_heap.work += 1
+                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                            _stmt_heap.collect()
+                _stmt_stack.append([])
+                try:
                     while True:
                         try:
                             value_7 = local_t2p_l2_2f5406a576_5
-                            value_8 = local_t2p_l1_135d58562b_4.get()
+                            value_8 = local_t2p_l1_135d58562b_4
                             if value_8 is None:
                                 raise PortableFault(1, None)
                             value_9 = value_8.get()
@@ -40,19 +59,22 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                             value_13 = value_7 < value_12
                             value_14 = value_13
                         finally:
-                            _roots.heap.poll()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
                         if not value_14:
                             break
                         try:
-                            with _roots.heap.statement_context:
-                                value_15 = local_t2p_l1_135d58562b_4.get()
-                                _roots.operands[-1].append(value_15)
+                            _stmt_stack.append([])
+                            try:
+                                value_15 = local_t2p_l1_135d58562b_4
                                 if value_15 is None:
                                     raise PortableFault(1, None)
                                 value_16 = value_15.get()
-                                _roots.operands[-1].append(value_16)
+                                _stmt_stack[-1].append(value_16)
                                 value_17 = local_t2p_l2_2f5406a576_5
-                                value_18 = _roots.keep(value_17)
+                                value_18 = value_17
                                 if math.isnan(value_18):
                                     value_18 = 0
                                 elif math.isinf(value_18):
@@ -66,14 +88,13 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                                 value_21 = value_20 >= 65.0
                                 value_22 = value_21
                                 if value_21:
-                                    value_23 = local_t2p_l1_135d58562b_4.get()
-                                    _roots.operands[-1].append(value_23)
+                                    value_23 = local_t2p_l1_135d58562b_4
                                     if value_23 is None:
                                         raise PortableFault(1, None)
                                     value_24 = value_23.get()
-                                    _roots.operands[-1].append(value_24)
+                                    _stmt_stack[-1].append(value_24)
                                     value_25 = local_t2p_l2_2f5406a576_5
-                                    value_26 = _roots.keep(value_25)
+                                    value_26 = value_25
                                     if math.isnan(value_26):
                                         value_26 = 0
                                     elif math.isinf(value_26):
@@ -90,7 +111,7 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                                     try:
                                         value_30 = None
                                         try:
-                                            value_32 = local_t2p_l1_135d58562b_4.get()
+                                            value_32 = local_t2p_l1_135d58562b_4
                                             if value_32 is None:
                                                 raise PortableFault(1, None)
                                             value_33 = value_32.get()
@@ -107,7 +128,7 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                                         else:
                                             value_36 = int(value_36)
                                         value_37 = int(value_36) & ((1 << 64) - 1)
-                                        value_38 = local_t2p_l1_135d58562b_4.get()
+                                        value_38 = local_t2p_l1_135d58562b_4
                                         if value_38 is None:
                                             raise PortableFault(1, None)
                                         value_39 = value_38.get()
@@ -130,9 +151,22 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                                             raise PortableFault(1, None)
                                         value_31.cells[value_37].value = value_44
                                     finally:
-                                        _roots.heap.poll()
+                                        if _stmt_heap.tables:
+                                            _stmt_heap.work += 1
+                                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                                _stmt_heap.collect()
                                 else:
                                     pass
+                            except (_Return, _Thrown) as _stmt_error:
+                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                    _stmt_stack[-2].append(_stmt_error.value)
+                                raise
+                            finally:
+                                _stmt_stack.pop()
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
                         except _Continue:
                             pass
                         except _Break:
@@ -143,33 +177,76 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_fd8f353653(state, local_t2p_l0_f
                                 value_46 = value_45 + 1.0
                                 local_t2p_l2_2f5406a576_5 = value_46
                             finally:
-                                _roots.heap.poll()
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
                         except _Continue:
                             continue
                         except _Break:
                             break
-            with _roots.heap.statement_context:
-                value_47 = local_t2p_l1_135d58562b_4.get()
-                _roots.operands[-1].append(value_47)
+                except (_Return, _Thrown) as _stmt_error:
+                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                        _stmt_stack[-2].append(_stmt_error.value)
+                    raise
+                finally:
+                    _stmt_stack.pop()
+                    if _stmt_heap.tables:
+                        _stmt_heap.work += 1
+                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                            _stmt_heap.collect()
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_47 = local_t2p_l1_135d58562b_4
                 value_48 = _Cell(value_47)
-                _roots.operands[-1].append(value_48)
+                _stmt_stack[-1].append(value_48)
                 value_49 = _Cell(0.0)
-                _roots.operands[-1].append(value_49)
-                value_50 = local_t2p_l1_135d58562b_4.get()
-                _roots.operands[-1].append(value_50)
+                _stmt_stack[-1].append(value_49)
+                value_50 = local_t2p_l1_135d58562b_4
                 if value_50 is None:
                     raise PortableFault(1, None)
                 value_51 = value_50.get()
-                _roots.operands[-1].append(value_51)
-                value_52 = _roots.keep(len(value_51.cells))
+                _stmt_stack[-1].append(value_51)
+                value_52 = len(value_51.cells)
                 value_53 = int(value_52) & ((1 << 64) - 1)
                 value_54 = float(value_53)
                 value_55 = _Cell(value_54)
-                _roots.operands[-1].append(value_55)
+                _stmt_stack[-1].append(value_55)
                 value_56 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Stri_642b9d4860(state, value_48, value_49, value_55)
                 return value_56
-            with _roots.heap.statement_context:
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
                 raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value
@@ -182,24 +259,43 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
         from pcc_js.runtime.units.public_source import text_units_c29b368f8d as unit_6995801ca66b
         _linked_fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457 = True
     with state._heap.frame(state, (local_t2p_l3_4724bf89c3_0,)) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 value_2 = local_t2p_l3_4724bf89c3_0.get()
                 value_3 = _Cell(value_2)
-                _roots.operands[-1].append(value_3)
+                _stmt_stack[-1].append(value_3)
                 value_4 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Unit_3c738b4fff(state, value_3)
-                _roots.operands[-1].append(value_4)
-                local_t2p_l4_683efe3e44_4 = _roots.bind(_Cell(value_4))
-            with _roots.heap.statement_context:
+                _stmt_stack[-1].append(value_4)
+                local_t2p_l4_683efe3e44_4 = value_4
+                _roots.scopes[-1].append(local_t2p_l4_683efe3e44_4)
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
                 try:
                     local_t2p_l5_b0cb50bf84_5 = 0.0
                 finally:
-                    _roots.heap.poll()
-                with _roots.heap.statement_context:
+                    if _stmt_heap.tables:
+                        _stmt_heap.work += 1
+                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                            _stmt_heap.collect()
+                _stmt_stack.append([])
+                try:
                     while True:
                         try:
                             value_7 = local_t2p_l5_b0cb50bf84_5
-                            value_8 = local_t2p_l4_683efe3e44_4.get()
+                            value_8 = local_t2p_l4_683efe3e44_4
                             if value_8 is None:
                                 raise PortableFault(1, None)
                             value_9 = value_8.get()
@@ -209,19 +305,22 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                             value_13 = value_7 < value_12
                             value_14 = value_13
                         finally:
-                            _roots.heap.poll()
+                            if _stmt_heap.tables:
+                                _stmt_heap.work += 1
+                                if _stmt_heap.work >= _stmt_heap._poll_at:
+                                    _stmt_heap.collect()
                         if not value_14:
                             break
                         try:
-                            with _roots.heap.statement_context:
-                                value_15 = local_t2p_l4_683efe3e44_4.get()
-                                _roots.operands[-1].append(value_15)
+                            _stmt_stack.append([])
+                            try:
+                                value_15 = local_t2p_l4_683efe3e44_4
                                 if value_15 is None:
                                     raise PortableFault(1, None)
                                 value_16 = value_15.get()
-                                _roots.operands[-1].append(value_16)
+                                _stmt_stack[-1].append(value_16)
                                 value_17 = local_t2p_l5_b0cb50bf84_5
-                                value_18 = _roots.keep(value_17)
+                                value_18 = value_17
                                 if math.isnan(value_18):
                                     value_18 = 0
                                 elif math.isinf(value_18):
@@ -235,14 +334,13 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                                 value_21 = value_20 >= 97.0
                                 value_22 = value_21
                                 if value_21:
-                                    value_23 = local_t2p_l4_683efe3e44_4.get()
-                                    _roots.operands[-1].append(value_23)
+                                    value_23 = local_t2p_l4_683efe3e44_4
                                     if value_23 is None:
                                         raise PortableFault(1, None)
                                     value_24 = value_23.get()
-                                    _roots.operands[-1].append(value_24)
+                                    _stmt_stack[-1].append(value_24)
                                     value_25 = local_t2p_l5_b0cb50bf84_5
-                                    value_26 = _roots.keep(value_25)
+                                    value_26 = value_25
                                     if math.isnan(value_26):
                                         value_26 = 0
                                     elif math.isinf(value_26):
@@ -259,7 +357,7 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                                     try:
                                         value_30 = None
                                         try:
-                                            value_32 = local_t2p_l4_683efe3e44_4.get()
+                                            value_32 = local_t2p_l4_683efe3e44_4
                                             if value_32 is None:
                                                 raise PortableFault(1, None)
                                             value_33 = value_32.get()
@@ -276,7 +374,7 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                                         else:
                                             value_36 = int(value_36)
                                         value_37 = int(value_36) & ((1 << 64) - 1)
-                                        value_38 = local_t2p_l4_683efe3e44_4.get()
+                                        value_38 = local_t2p_l4_683efe3e44_4
                                         if value_38 is None:
                                             raise PortableFault(1, None)
                                         value_39 = value_38.get()
@@ -299,9 +397,22 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                                             raise PortableFault(1, None)
                                         value_31.cells[value_37].value = value_44
                                     finally:
-                                        _roots.heap.poll()
+                                        if _stmt_heap.tables:
+                                            _stmt_heap.work += 1
+                                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                                _stmt_heap.collect()
                                 else:
                                     pass
+                            except (_Return, _Thrown) as _stmt_error:
+                                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                                    _stmt_stack[-2].append(_stmt_error.value)
+                                raise
+                            finally:
+                                _stmt_stack.pop()
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
                         except _Continue:
                             pass
                         except _Break:
@@ -312,33 +423,76 @@ def fn_pcc_web_semantics_browser_ascii_ts_jsBro_d5cf225457(state, local_t2p_l3_4
                                 value_46 = value_45 + 1.0
                                 local_t2p_l5_b0cb50bf84_5 = value_46
                             finally:
-                                _roots.heap.poll()
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
                         except _Continue:
                             continue
                         except _Break:
                             break
-            with _roots.heap.statement_context:
-                value_47 = local_t2p_l4_683efe3e44_4.get()
-                _roots.operands[-1].append(value_47)
+                except (_Return, _Thrown) as _stmt_error:
+                    if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                        _stmt_stack[-2].append(_stmt_error.value)
+                    raise
+                finally:
+                    _stmt_stack.pop()
+                    if _stmt_heap.tables:
+                        _stmt_heap.work += 1
+                        if _stmt_heap.work >= _stmt_heap._poll_at:
+                            _stmt_heap.collect()
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                value_47 = local_t2p_l4_683efe3e44_4
                 value_48 = _Cell(value_47)
-                _roots.operands[-1].append(value_48)
+                _stmt_stack[-1].append(value_48)
                 value_49 = _Cell(0.0)
-                _roots.operands[-1].append(value_49)
-                value_50 = local_t2p_l4_683efe3e44_4.get()
-                _roots.operands[-1].append(value_50)
+                _stmt_stack[-1].append(value_49)
+                value_50 = local_t2p_l4_683efe3e44_4
                 if value_50 is None:
                     raise PortableFault(1, None)
                 value_51 = value_50.get()
-                _roots.operands[-1].append(value_51)
-                value_52 = _roots.keep(len(value_51.cells))
+                _stmt_stack[-1].append(value_51)
+                value_52 = len(value_51.cells)
                 value_53 = int(value_52) & ((1 << 64) - 1)
                 value_54 = float(value_53)
                 value_55 = _Cell(value_54)
-                _roots.operands[-1].append(value_55)
+                _stmt_stack[-1].append(value_55)
                 value_56 = unit_6995801ca66b.fn_pcc_js_semantics_text_units_ts_utf16Stri_642b9d4860(state, value_48, value_49, value_55)
                 return value_56
-            with _roots.heap.statement_context:
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
                 raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value

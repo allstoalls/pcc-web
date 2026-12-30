@@ -1,6 +1,5 @@
 """Read compiler CSS syntax through checked cells in the current document."""
 
-from ._support import _reference_identity
 from ._selector_tokens import class_token
 
 _ASCII_LOWER = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz")
@@ -102,48 +101,12 @@ def ascii_upper(value):
 def _dom_node(document, index):
     if document is None or index < 0:
         return None
-    storage = document.get()._read(0)
+    storage = document.get()._read(1)
     return None if storage is None else _at(storage.get().cells, index)
 
 
 def dom_node(document, index):
     return _dom_node(document.get(), index.get())
-
-
-def receiver_index(realm, receiver, owner):
-    """Search the current realm's live wrappers, without copying each JsValue."""
-    reference = realm.get()
-    if reference is None:
-        return None
-    browser = reference.get()
-    wrappers = browser._read(4)
-    if wrappers is None:
-        return None
-    identity = None
-    for position, cell in enumerate(wrappers.get().cells):
-        wrapper = cell.get()
-        if type(wrapper._payload) is not tuple:
-            return None
-        if wrapper.tag != 6:
-            continue
-        if identity is None:
-            value = receiver.get()
-            if value.tag != 6 or type(value._payload) is not tuple:
-                return None
-            identity = _reference_identity(value._read(0))
-        if _reference_identity(wrapper._read(0)) != identity:
-            continue
-        node = _dom_node(browser._read(0), position)
-        if node is None:
-            return None
-        kind = owner.get()
-        if (kind == 'Node' or (kind == 'Document' and position == 0)
-                or (kind == 'Element' and node.get()._read(2) != '')
-                or (kind == 'CharacterData' and node.get()._read(1) in ('#text', '#comment'))):
-            return float(position)
-        break
-    # Cross-document receivers and illegal invocations need their source error.
-    return None
 
 
 def _syntax_text(nodes, position, name):
@@ -153,7 +116,7 @@ def _syntax_text(nodes, position, name):
     return _read_kind(_at(nodes, field), 'string', _TEXT)
 
 
-def match_at(state, data, tokens, end, document, index):
+def match_at(observation, data, tokens, end, document, index):
     """Match one simple selector. Complex selectors keep the source traversal."""
     number = index.get()
     if number < 0:
@@ -175,14 +138,15 @@ def match_at(state, data, tokens, end, document, index):
     kind = _syntax_text(nodes, token, 'type')
     if kind not in ('ClassSelector', 'IdSelector', 'TypeSelector'):
         return None
+    # A non-subject read must record tree dependencies even when a type
+    # selector needs no attributes. The source traversal owns those edges.
+    reads = observation.get()
+    if reads is None:
+        return None
+    subject = reads.get()._read(0)
+    if subject >= 0 and subject != number:
+        return None
     if kind != 'TypeSelector':
-        # Non-subject reads must be recorded for later style invalidation.
-        reads = state.global_t2p_rt_css_selectors_ts_reads_2966____caa02545b3.get()
-        if reads is None:
-            return None
-        subject = reads.get()._read(0)
-        if subject >= 0 and subject != number:
-            return None
         attributes = element._read(8)
         if attributes is None:
             return None
